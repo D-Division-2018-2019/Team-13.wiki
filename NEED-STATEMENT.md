@@ -1,12 +1,13 @@
 # NEED STATEMENT
 
-1. Newly lanuched insect museum is willin to make bug bot throuh which they can show audience the basic features of various
-   insects.
-   Product Defination:
-1. Need Statement:spider bug bot.
-2. Designers:Laxmi(456),Veeresh(433),Vedant(431),Pranav(462)
+1. Newly lanuched insect museum is willin to make bug bot throuh which they can show audience the basic features of various insects.
+
+## Product Definition:
+
+1. Need Statement: spider bug bot.
+2. Designers : Laxmi(456),Veeresh(433),Vedant(431),Pranav(462)
 3. Clients:
-4. Users:children
+4. Users: children
 
 |Questions such as|This question helps the designers to|  
 |-----------------|------------------------------------|
@@ -20,40 +21,49 @@
 |8.What should be the strength of bug bot?|
 |9.It should be manual or automatic?| Establish constraints|    
 |10.What should be the function of the bug bot?|
-      
-   
 
-        Identify Clients Objective
+Identify Clients Objective
   
-         1.Cost efficient
-         2.Easy to use
-         3.Entertainment
-         4.portability 
+ 1.Durability
+ 2.Easy to use
+ 3.Entertainment
+ 4.portability 
 
 
-                           Pair-wise Comparison Chart(PCC)
-       
-         |Objectives|Easy to use|Cost efficient|Entertainment|Portability|score|
-         |----------|-----------|--------------|-------------|-----------|-----|
-         |Easy to use|
-         |Cost efficient| 
-         |Entertainment|
-         |Portability|
+## Pair-wise Comparison Chart(PCC)
+
+
+|Objectives|Easy to use|Durability|Entertainment|Portability|score|
+|----------|-----------|----------|-------------|-----------|-----|
+|Easy to use|***|1|1|1|3
+|Durability|0|***|1|1|2|
+|Entertainment|0|0|***|1|1|
+|Portability|0|0|0|***|0|
          
          
-          Basic Definition:
-                           We should design spider bug bot which is easy to use,it should be freely movable,
-           and that can make the children entertainment.
+** Basic Definition:**
+**problem definition version 1.1**
+Design spider bug bot which can be used in newly launched insect museum which is willing to make bug bots through which they can show audience the basic features of various insects . and entertain the audience.
 
-          Definition On Constraints:
-                            We should design a spider bug bot of the cost Rs 4000.It should be the size of
-           15 centimeters.It should be controlled by remote sensor.Spider bug bot contains 4 legs.
+*Constraints:
+1. cost should be rs.4000
+2. size should be 1cm5*15cm*15cm
+3. should sense the obstacle at 5cm distance
 
-          Definition On Functions:
-                             We should design spider bug bot which is operated by remote controller.That 
-           can make the entertainment to the children.
 
-          Problem Definition:
-                             We should design spider bug bot which should be easy to use,freely movable,
-           portability and that can make the children entertainment.it should be the size of 15 centimeters
-            and cost of Rs 4000.It should be contrilled by remote and also contains 4 legs. 
+**problem definition 1.2**
+**Definition On Constraints:**
+
+ Design a spider bug bot of the cost Rs 4000.It should be the size of
+15 cubic centi meters by volume. Which sense the obstacles at the distance 0f 5cm,.that can be used in insect museum through which we can show audience the basic features of various insects. And entertain the audience. 
+
+**Functions:**
+1. should move freely
+2.should sense the obstacles
+3.should be controlled by remote
+
+**Problem definition1.3**
+**Definition On Functions:
+
+Design spider bug bot of cost rs.4000 which is operated by remote controller.It should be of the size 15 cubic cm by volume.which senses the obstacle at the distance of 5 cm.it can be used in the insect museum through which we can show basic parts and features of various insects,that should the entertainment the audience.
+
