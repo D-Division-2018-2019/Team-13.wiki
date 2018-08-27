@@ -5,7 +5,48 @@ The bots were buid by tech firm  EPFL in lausanne switerzland ,and the research 
  Robert Wood, leader of Harvard’s robotic-fly project and a professor at the university’s school of engineering and applied sciences.
 After more than seven years of work studying flight dynamics and improving various parts, Wood’s fly finally took off this spring. “When I got the fly to take off, I was literally jumping up and down in the lab,” he says.
 
-Other researchers have built robots that mimic insects, but this is the first two-winged robot built on such a small scale that can take off using the same motions as a real fly. The dynamics of such flight are very complicated and have been studied for years by researchers such as Ron Fearing, Wood’s former PhD advisor at the University of California, Berkeley. Fearing, who is building his own robotic insects, says that he was very impressed with the fact that Wood’s insect can fly: “It is certainly a major breakthrough.” But Fearing says that it is the first of many challenges in building a practical fly
+Other researchers have built robots that mimic insects, but this is the first two-winged robot built on such a small scale that can take off using the same motions as a real fly. The dynamics of such flight are very complicated and have been studied for years by researchers such as Ron Fearing, Wood’s former PhD advisor at the University of California, Berkeley. Fearing, who is building his own robotic insects, says that he was very impressed with the fact that Wood’s insect can fly: “It is certainly a major breakthrough.” But Fearing says that it is the first of many challenges in building a practical fly.
+
+![spider bug bot](https://farm6.static.flickr.com/5214/5422686531_d03a604389_b.jpg)
+
+
+
+## Principle of bug bot
+
+A mobile robot needs locomotion mechanisms to make it enable to move through its environment. There 
+are several mechanisms to accomplish this aim; for example one, four, and six legged locomotion and 
+many configurations of wheeled locomotion. The focus of this elaboration is legged and wheeled locomotion. 
+
+**six leg robot mechanism:**
+
+Six legged locomotion is the most popular legged locomotion concept because of the ability of static 
+stable walking. The most used static stable gait is the tripod gait, where each times the two exterior legs 
+on the one side and the inner leg of the other side are moved together. Due to the possibility of static 
+stable gaits the control complexity is reduced on the one hand, because there is no issue of stability 
+control in general, but on the other hand most six legged robots legs have three degrees of freedom and 
+six legs have to be controlled, so leg coordination becomes more complex. Six legged robots are often 
+inspired by nature, two examples of such robots are Lauron (figure 14) and Genghis (figure 15). 
+One approach to reduce the complexity of controlling is to decentralize the control of the robot. Studies of 
+the nervous system of six legged animals have shown that most six legged animals control their leg 
+movement locally and not by brain [2]. An often used example for six legged robots is the stick insect. 
+Lauron III (Figure 14) is an example of a six legged robot which is inspired it. The Lauron project began 
+in 1993, Lauron III is the current robot which was developed in 2001and is still advanced by the 
+Forschungszentrum Informatik, group IDS in Karlsruhe. Lauron III has a lenth of 0.5 meter, a height of 
+0.3 meter, width of 0.8 meter, a weight of 18 kg and each leg has three degrees of freedom. Each leg is 
+controlled by one Siemens 80C176 microcontroller, all legs are connected among each other and with an 
+onboard PC/104 (equipped with a Pentium II 400 and a Real Time Linux) by a CAN-Bus [12]. 
+The control software of Lauron III is built (like the hardware architecture) hierarchically. The software is 
+divided into modules for different subtask and is distributed to the microcontrollers and the PC/104. 
+These different modules are a joint controller for each joint (gets as input an angle and sets the joint 
+accordant to the angle), a leg controller for each leg (routes angles to the joint controllers to set the 
+footprint to a defined position) and a gait controller (coordinates the legs). Dividing the complex overall 
+control system into smaller subsystems makes developing the overall system easier and more 
+understandable. Another advantage is that subsystems can be developed and tested independently without 
+changing the whole system.
+
+![6 leg mechanism](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWWVWGjRvHsmv_RnZ8RDCALzzVx983f3q04Tp1CIsv8uW_x0tV)
+ 
+ 
 
 ## Application of bug bot
 
@@ -14,13 +55,42 @@ Other researchers have built robots that mimic insects, but this is the first tw
 Defusing bombs such as land mines.
 * Currently robots with tracks are used to do this but this robot spider would have the serious advantage in that it could be used in more impassable areas than the current robots. 
 * Guarding property.
-![spider bug bot](https://farm6.static.flickr.com/5214/5422686531_d03a604389_b.jpg)
+
+
+
+
+
+
+
+
+
 
 
 
 ![bug bot](https://upload.wikimedia.org/wikipedia/commons/6/69/HEX_BUG_DELTA_03.jpg)
 
 ## Components 
+
+* DC motor mounts
+
+* Click and stick base 
+
+* Power switch
+
+* spider's bezel
+
+* wheels
+
+* Arduino nano microcontroller
+
+* microcontroller connections
+
+* LED's
+
+* stabilizer bar
+
+### Components description
+
 ### 1. Microcontroller
 
 A microcontroller is a small computer on a single integrated circuit. In modern terminology, it is similar to, but less sophisticated than, a system on a chip or SoC; an SoC may include a microcontroller as one of its components. A microcontroller contains one or more CPUs (processor cores) along with memory and programmable input/output peripherals. Program memory in the form of ferroelectric RAM, NOR flash or OTP ROM is also often included on chip, as well as a small amount of RAM. Microcontrollers are designed for embedded applications, in contrast to the microprocessors used in personal computers or other general purpose applications consisting of various discrete chips.
@@ -76,6 +146,23 @@ IR sensors are used in various Sensor based projects and also in various electro
 
 ![stabilizer](https://upload.wikimedia.org/wikipedia/commons/a/a9/Alfetta_front_suspension_antiroll.jpg)
 
+## 6.DC motor 
+A motor is an electrical machine which converts electrical energy into mechanical energy.
+
+![DC motor](https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Transformer3d_col3.svg/1280px-Transformer3d_col3.svg.png)
+
+**The principle of working of a DC motor**:"whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force". The direction of this force is given by Fleming's left hand rule and it's magnitude is given by F = BIL. Where, B = magnetic flux density, I = current and L = length of the conductor within the magnetic field.
+
+When the armature of the motor is rotating, the conductors are also cutting the magnetic flux lines  and hence according to the Faraday's law of electromagnetic induction, an emf inducThe circuit diagram below illustrates the direction of the back emf and armature current. Magnitude of Back emf can be given by the emf equation of DC generator.es in the armature conductors. The direction of this induced emf is such that it opposes the armature current (Ia) .
+
+![motor circuit diagram](https://2.bp.blogspot.com/-LQ82_vbXsos/Uwl6nP7xZbI/AAAAAAAAAfA/8T76bjDuzkY/s1600/back-emf.png)
+
+## DIY projects:
+* https://youtu.be/-vVblGllMgw
+* https://youtu.be/LBVLnVpoPY
+* https://yout.be/8u0qE6suEHE
+
+
 ## Refrence
 
 * https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/PnJunction-LED-E.svg/395px-PnJunction-LED-E.svg.png]
@@ -91,3 +178,7 @@ IR sensors are used in various Sensor based projects and also in various electro
 *https://farm6.static.flickr.com/5214/5422686531_d03a604389_b.jpg 
 * https://en.wikipedia.org/wiki/Microcontroller
 * https://upload.wikimedia.org/wikipedia/commons/a/a9/Alfetta_front_suspension_antiroll.jpg
+* https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Transformer3d_col3.svg/1280px-Transformer3d_col3.svg.png
+*https://2.bp.blogspot.com/-LQ82_vbXsos/Uwl6nP7xZbI/AAAAAAAAAfA/8T76bjDuzkY/s1600/back-emf.png
+* https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html 
+* http://www2.cs.siu.edu/~hexmoor/classes/CS404-S09/RobotLocomotion.pdf
