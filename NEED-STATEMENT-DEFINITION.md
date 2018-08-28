@@ -3,7 +3,7 @@
 
 1. Need Statement: spider bug bot.
 2. Designers : Laxmi(456),Veeresh(433),Vedant(431),Pranav(462)
-3. Guide: Mr.Raghuraja adi,Sanjeev kavale
+3. Guide: Prof.Raghuraja adi, Prof.Sanjeev kavale
 4. Users: All age group people
 
 |Questions such as|This question helps the designers to|  
@@ -19,11 +19,23 @@
 |9.It should be manual or automatic?| Establish constraints|    
 |10.What should be the function of the bug bot?|
 
+
+**Literary survey**
+
+|Observation and from Lit.survey|Requirments|
+|-------------------------------|-----------|
+|1.Based on durability of the bot|The bot should withstand the high force if it comes in contact with. Should have high strength|
+|2.Based on the cost of competeing products in the market|Cost of the bug bot should not exceed more than Rs.4000|
+|3.The bug bot starts working|The bug bot should work for minimum 3 hours continuously|
+
 Identify Clients Objective
   
  1.Durability
+
  2.Easy to use
+
  3.Entertainment
+
  4.portability 
 
 
@@ -43,25 +55,31 @@ Identify Clients Objective
 
 Design spider bug bot which can be used in newly launched insect museum which is willing to make bug bots through which they can show audience the basic features of various insects . and entertain the audience.
 
-*Constraints:
+### Constraints:
 1. cost should be rs.4000
-2. size should be 1cm5*15cm*15cm
+
+2. size should be 15cm.15cm.15cm
+
 3. should sense the obstacle at 5cm distance
 
 
 **problem definition 1.2**
-**Definition On Constraints:**
+
 
  Design a spider bug bot of the cost Rs 4000.It should be the size of
 15 cubic centi meters by volume. Which sense the obstacles at the distance 0f 5cm,.that can be used in insect museum through which we can show audience the basic features of various insects. And entertain the audience. 
 
 **Functions:**
-1. should move freely
+
+1.should move freely
+
 2.should sense the obstacles
+
 3.should be controlled by remote
 
-**Problem definition1.3**
-**Definition On Functions:
 
-Design spider bug bot of cost rs.4000 which is operated by remote controller.It should be of the size 15 cubic cm by volume.which senses the obstacle at the distance of 5 cm.it can be used in the insect museum through which we can show basic parts and features of various insects,that should the entertainment the audience.
+**Problem definition1.3**
+
+
+Design spider bug bot of cost rs.4000 which is operated by remote controller. It should be of the size 15 cubic cm by volume. which senses the obstacle at the distance of 5 cm.it can be used in the insect museum through which we can show basic parts and features of various insects,that should the entertainment the audience.
 
