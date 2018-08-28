@@ -162,6 +162,8 @@ When the armature of the motor is rotating, the conductors are also cutting the 
 * https://youtu.be/LBVLnVpoPY
 * https://yout.be/8u0qE6suEHE
 
+The above DIY projects describes about the process to build a spider bug bot .The way it works .It also describes the various parts used to build an spider bug bot. 
+
 
 ## Refrence
 
