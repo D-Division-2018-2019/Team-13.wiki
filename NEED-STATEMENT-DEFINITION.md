@@ -1,8 +1,5 @@
-# NEED STATEMENT
+#  Problem Definition
 
-1. Newly lanuched insect museum is willin to make bug bot throuh which they can show audience the basic features of various insects.
-
-## Product Definition:
 
 1. Need Statement: spider bug bot.
 2. Designers : Laxmi(456),Veeresh(433),Vedant(431),Pranav(462)
