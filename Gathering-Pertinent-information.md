@@ -234,6 +234,21 @@ BY:Vimal Chintapatla
 By AndyTallack in Technology Robots)
 
 
+* https://www.youtube.com/watch?v=EBrX3smHtes
+(How to make a simple walking insect robot.
+By:Burhan Saifullah)
+
+
+* Design and prototype of a six-leggedwalking insect robotServet Soyguder and Hasan AlliMechanical Engineering Department, Firat University, Elazig, Turke .
+
+Design of six-legged walking insect robotOur design is inspired by the creature rather than an attemptto copy it, since that is not always possible or desirable withcurrent technology. Although the locomotion of animals,including many insects, is superior to current robots, we use adifferent design for our legged robot than that found innature. Our motion mechanism couples the robot joints inorder to reduce the number of actuators and simplify thecontrol. Actuators are generally heavy, so a reduction in theirnumber lowers energy consumption.The recent robots use at least one actuator for each leg(such as RHex) and generally one actuator per joint (Saranliet al., 2001; Lin et al., 2005; Lin et al., 2006; Barfoot et al.,2006). Simple mechanical coupling can ease the design oflegged robots and use fewer actuators. However, this reducesmobility, so only straight-line trajectories are attempted in thisstudy.The legged robot has two degrees of freedom (DOF) ineach of its identical legs. Our aim is for the robot to walk onsmooth ground and to verify a tripod gait pattern similar to cockroach.
+
+(PDF) Design and prototype of a six-legged.... Available from: https://www.researchgate.net/publication/233603604_Design_and_prototype_of_a_six-legged_walking_insect_robot [accessed Aug 28 2018].
+
+(PDF) Design and prototype of a six-legged.... Available from: https://www.researchgate.net/publication/233603604_Design_and_prototype_of_a_six-legged_walking_insect_robot [accessed Aug 28 2018].
+
+
+
 
 The above DIY projects describes about the process to build a spider bug bot .The way it works .It also describes the various parts used to build an spider bug bot. 
 
