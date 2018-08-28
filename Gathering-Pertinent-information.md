@@ -172,6 +172,20 @@ When the armature of the motor is rotating, the conductors are also cutting the 
 ![motor circuit diagram](https://2.bp.blogspot.com/-LQ82_vbXsos/Uwl6nP7xZbI/AAAAAAAAAfA/8T76bjDuzkY/s1600/back-emf.png)
                                        [fig.10:Motor circuit diagram]
 
+### Cost Estimation:
+
+|Component|Cost in rupees|
+|---------|--------------|
+|LED| 10|
+|Arduino nano| 200 |
+|Power switch| 40 |
+|DC motor| 35 |
+|Bezel| 50 |
+|Wheels| 150 |
+|Connection wires| 200 |
+|Others| 500 |
+|TOTAL| 1185 |
+
 
 # DIY projects:
 ## 1.bug robot:
@@ -205,9 +219,20 @@ In 1984, Italian neuroscientist Valentino Braitenberg published a book exploring
                                                   [fig12:Animal robot]
 
 
+* https://www.youtube.com/watch?v=jzJrXy5HVHw
+How to make Mini Bug Bot | Ant Robot | Very Easy & Super Simple!
+BY:Vimal Chintapatla 
+ 
+
 
 * https://youtu.be/8u0qE6suEHE
-* 
+(Video to build a bug bot)
+
+
+* https://www.instructables.com/id/BaW-Bot-Part-2-Build-the-motor-controller-body/
+(BAW-BOT PART 2: BUILD THE MOTOR-CONTROLLER & BODY
+By AndyTallack in Technology Robots)
+
 
 
 The above DIY projects describes about the process to build a spider bug bot .The way it works .It also describes the various parts used to build an spider bug bot. 
@@ -329,3 +354,9 @@ By Techgenie in Technology Electronics
 (Build An Obstacle-Dodging Bug Bot
 A simple but smart robot
 By Sean Michael Ragan  May 20, 2016)
+
+
+* https://www.goodreads.com/book/show/122299.Robot_Building_for_Beginners
+(Robot Building for Beginners
+by David Cook)
+
