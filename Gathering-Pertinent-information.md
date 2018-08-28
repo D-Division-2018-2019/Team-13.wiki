@@ -9,7 +9,7 @@ Other researchers have built robots that mimic insects, but this is the first tw
 
 ![spider bug bot](https://farm6.static.flickr.com/5214/5422686531_d03a604389_b.jpg)
 
-[Fig.1:spider bug bot]
+                                  [Fig.1:spider bug bot]
 
 
 ## Principle of bug bot
@@ -47,7 +47,7 @@ changing the whole system.
 
 ![6 leg mechanism](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWWVWGjRvHsmv_RnZ8RDCALzzVx983f3q04Tp1CIsv8uW_x0tV)
  
-[fig.2:Six leg mechanism]
+                                        [fig.2:Six leg mechanism]
  
 
 ## Application of bug bot
@@ -71,7 +71,7 @@ Defusing bombs such as land mines.
 
 ![bug bot](https://upload.wikimedia.org/wikipedia/commons/6/69/HEX_BUG_DELTA_03.jpg)
 
-[3.Bug bot]
+                                           [3.Bug bot]
 
 ## Components 
 
@@ -103,7 +103,7 @@ Microcontrollers are used in automatically controlled products and devices, such
 
 ![Arduino](https://upload.wikimedia.org/wikipedia/commons/0/0f/Clone-Arduino-nano.jpg)
 
-[fig.3:Ardino nano microcontroller]
+                                           [fig.3:Ardino nano microcontroller]
 
 ## Arduino Architecture:
 Arduino’s processor basically uses the Harvard architecture where the program code and program data have separate memory. It consists of two memories- Program memory and the data memory.The code is stored in the flash program memory, whereas the data is stored in the data memory. The Atmega328 has 32 KB of flash memory for storing code (of which 0.5 KB is used for the bootloader), 2 KB of SRAM and 1 KB of EEPROM and operates with a clock speed of 16MHz.
@@ -113,7 +113,7 @@ Arduino’s processor basically uses the Harvard architecture where the program 
 2. ### Led
 ![led](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/LED%2C_5mm%2C_green_%28en%29.svg/432px-LED%2C_5mm%2C_green_%28en%29.svg.png)
 
-[fig.4:LED]
+                                                   [fig.4:LED]
 
 **Principle**: A light-emitting diode is a two-lead semiconductor light source. It is a p–n junction diode that emits light when activated. When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons.
 
@@ -122,7 +122,7 @@ A light-emitting diode is a two-lead semiconductor light source. It is a p–n j
 
 ![led diagram](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/PnJunction-LED-E.svg/395px-PnJunction-LED-E.svg.png)
 
-[fig.5:Interior view of LED]
+                                            [fig.5:Interior view of LED]
 
 
 ### 3.wheels
@@ -130,7 +130,7 @@ Wheel and axle, basic machine component for amplifying force. In its earliest fo
 
 ![wheels](https://us.123rf.com/450wm/arogant/arogant1111/arogant111100069/11519454-antikes-wagenrad-aus-holz-und-eisen-ges%C3%A4umten-gemacht-isoliert-%C3%BCber-wei%C3%9Fem-hintergrund.jpg?ver=6)
 
-[fig.6:Wheels]
+                                               [fig.6:Wheels]
 
 
 
@@ -148,7 +148,7 @@ IR sensors are used in various Sensor based projects and also in various electro
 
 ![ir sensor](https://upload.wikimedia.org/wikipedia/commons/d/da/Infrared_Transceiver_Circuit.jpg)
 
-[fig.7:IR Sensor]
+                                            [fig.7:IR Sensor]
 
 
 ## 5.stabilizer bar
@@ -156,27 +156,26 @@ IR sensors are used in various Sensor based projects and also in various electro
 
 ![stabilizer](https://upload.wikimedia.org/wikipedia/commons/a/a9/Alfetta_front_suspension_antiroll.jpg)
 
-[fig.8:Stabilizer]
+                                                [fig.8:Stabilizer]
 
 ## 6.DC motor 
 A motor is an electrical machine which converts electrical energy into mechanical energy.
 
 ![DC motor](https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Transformer3d_col3.svg/1280px-Transformer3d_col3.svg.png)
 
-[fig.9:Motor]
+                                                     [fig.9:Motor]
 
 **The principle of working of a DC motor**:"whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force". The direction of this force is given by Fleming's left hand rule and it's magnitude is given by F = BIL. Where, B = magnetic flux density, I = current and L = length of the conductor within the magnetic field.
 
 When the armature of the motor is rotating, the conductors are also cutting the magnetic flux lines  and hence according to the Faraday's law of electromagnetic induction, an emf inducThe circuit diagram below illustrates the direction of the back emf and armature current. Magnitude of Back emf can be given by the emf equation of DC generator.es in the armature conductors. The direction of this induced emf is such that it opposes the armature current (Ia) .
 
 ![motor circuit diagram](https://2.bp.blogspot.com/-LQ82_vbXsos/Uwl6nP7xZbI/AAAAAAAAAfA/8T76bjDuzkY/s1600/back-emf.png)
-[fig.10:Motor circuit diagram]
+                                       [fig.10:Motor circuit diagram]
 
 
 ## DIY projects:
-* https://youtu.be/-vVblGllMgw
-* https://youtu.be/LBVLnVpoPY
-* https://yout.be/8u0qE6suEHE
+* https://youtu.be/8u0qE6suEHE
+
 
 The above DIY projects describes about the process to build a spider bug bot .The way it works .It also describes the various parts used to build an spider bug bot. 
 
