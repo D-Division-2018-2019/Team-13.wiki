@@ -3,8 +3,8 @@
 
 1. Need Statement: spider bug bot.
 2. Designers : Laxmi(456),Veeresh(433),Vedant(431),Pranav(462)
-3. Clients:
-4. Users: children
+3. Guide: Mr.Raghuraja adi,Sanjeev kavale
+4. Users: All age group people
 
 |Questions such as|This question helps the designers to|  
 |-----------------|------------------------------------|
