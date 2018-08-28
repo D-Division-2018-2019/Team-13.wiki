@@ -215,7 +215,7 @@ The above DIY projects describes about the process to build a spider bug bot .Th
 
 ## Refrence
 
-* https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/PnJunction-LED-E.svg/395px-PnJunction-LED-E.svg.png]
+
 * https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Transformer3d_col3.svg/325px-Transformer3d_col3.svg.png
 * https://youtu.be/-vVblgllMgw
 * https://goo.gl/images/YEe1wu
