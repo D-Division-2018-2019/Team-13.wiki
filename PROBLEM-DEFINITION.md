@@ -30,7 +30,7 @@
 
 Identify Clients Objective
   
- 1.Operating time
+ 1.Maximum Operating time
 
  2.Easy to use
 
@@ -42,8 +42,8 @@ Identify Clients Objective
 ## Pair-wise Comparison Chart(PCC)
 
 
-|Objectives|Easy to use|Operating time|Entertainment|Portability|score|
-|----------|-----------|----------|-------------|-----------|-----|
+|Objectives|Easy to use|Maximum Operating time|Entertainment|Portability|score|
+|----------|-----------|----------------------|-------------|-----------|-----|
 |Easy to use|***|1|1|1|3
 |Operating time|0|***|1|1|2|
 |Entertainment|0|0|***|1|1|
@@ -56,7 +56,7 @@ Identify Clients Objective
 Design spider bug bot which can be used in newly launched insect museum which is willing to make bug bots through which they can show audience the basic features of various insects . and entertain the audience.
 
 ### Constraints:
-1. cost should be below Rs.4000
+1. cost should not exceed Rs.4000
 
 2. size should be 15cm.15cm.15cm
 
@@ -66,7 +66,7 @@ Design spider bug bot which can be used in newly launched insect museum which is
 **problem definition 1.2**
 
 
- Design a spider bug bot of the cost of below Rs 4000.It should be the size of
+ Design a spider bug bot of the cost should not exceed Rs 4000.It should be the size of
 15 cubic centimeters by volume. Which sense the obstacles at the distance 0f 5cm,.that can be used in insect museum through which we can show audience the basic features of various insects. And entertain the audience. 
 
 **Functions:**
