@@ -173,8 +173,41 @@ When the armature of the motor is rotating, the conductors are also cutting the 
                                        [fig.10:Motor circuit diagram]
 
 
-## DIY projects:
+# DIY projects:
+## 1.bug robot:
+
+It is powered by a coin cell and moves very fast randomly like an insect. You can change and experiment with the shape of legs to change the direction of motion.
+Materials required:
+
+. Coin cell Holder
+
+. Coin cell battery
+
+. LEDs--------------- x 2
+
+. ON/Off Switch
+
+. Vibrator motor from an old mobile phone
+
+. Two Hard Wires (about 5 cm)
+
+![bug bot.1 pic](https://cdn.instructables.com/FR2/XOUW/INBZ01QW/FR2XOUWINBZ01QW.LARGE.jpg?auto=webp&crop=3:2)
+
+[bug bot circuit diagram]
+
+
+## 2.Animal bot
+
+In 1984, Italian neuroscientist Valentino Braitenberg published a book exploring how complex animal behaviors might arise from simple networks of nerves, sense organs, and muscles. That book, Vehicles, inspired a robotics movement now known as BEAM (Biology, Electronics, Aesthetics, Mechanics), which is dedicated to designing simple robots that do complex things. You can build your own BEAM robot with only four switches, two batteries, and two motors. Despite its simplicity, this basic, buglike robot can detect and avoid obstacles, shut down if lifted or flipped, and wake or sleep on command. 
+
+![DIY 2 ](https://www.popsci.com/sites/popsci.com/files/styles/655_1x_/public/opener_bug-bot.jpg?itok=JVMx3GiF&fc=37,27)
+
+                                                  [diy project 2]
+
+
+
 * https://youtu.be/8u0qE6suEHE
+* 
 
 
 The above DIY projects describes about the process to build a spider bug bot .The way it works .It also describes the various parts used to build an spider bug bot. 
@@ -199,3 +232,9 @@ The above DIY projects describes about the process to build a spider bug bot .Th
 *https://2.bp.blogspot.com/-LQ82_vbXsos/Uwl6nP7xZbI/AAAAAAAAAfA/8T76bjDuzkY/s1600/back-emf.png
 * https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html 
 * http://www2.cs.siu.edu/~hexmoor/classes/CS404-S09/RobotLocomotion.pdf
+* https://www.instructables.com/id/How-to-Make-a-Tiny-Bug-Robot-at-Home/
+(DIY project 1)
+* https://www.popsci.com/sites/popsci.com/files/styles/655_1x_/public/opener_bug-bot.jpg?itok=JVMx3GiF&fc=37,27
+(DIY project 2)
+(By Sean Michael Ragan  May 20, 2016) 
+https://www.popsci.com/build-an-obstacle-dodging-bug-bot
