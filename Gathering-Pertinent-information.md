@@ -25,16 +25,16 @@ on the one side and the inner leg of the other side are moved together. Due to t
 stable gaits the control complexity is reduced on the one hand, because there is no issue of stability 
 control in general, but on the other hand most six legged robots legs have three degrees of freedom and 
 six legs have to be controlled, so leg coordination becomes more complex. Six legged robots are often 
-inspired by nature, two examples of such robots are Lauron (figure 14) and Genghis (figure 15). 
+inspired by nature, two examples of such robots are Lauron  and Genghis . 
 One approach to reduce the complexity of controlling is to decentralize the control of the robot. Studies of 
 the nervous system of six legged animals have shown that most six legged animals control their leg 
-movement locally and not by brain [2]. An often used example for six legged robots is the stick insect. 
-Lauron III (Figure 14) is an example of a six legged robot which is inspired it. The Lauron project began 
+movement locally and not by brain . An often used example for six legged robots is the stick insect. 
+Lauron III  is an example of a six legged robot which is inspired it. The Lauron project began 
 in 1993, Lauron III is the current robot which was developed in 2001and is still advanced by the 
 Forschungszentrum Informatik, group IDS in Karlsruhe. Lauron III has a lenth of 0.5 meter, a height of 
 0.3 meter, width of 0.8 meter, a weight of 18 kg and each leg has three degrees of freedom. Each leg is 
 controlled by one Siemens 80C176 microcontroller, all legs are connected among each other and with an 
-onboard PC/104 (equipped with a Pentium II 400 and a Real Time Linux) by a CAN-Bus [12]. 
+onboard PC/104 (equipped with a Pentium II 400 and a Real Time Linux) by a CAN-Bus . 
 The control software of Lauron III is built (like the hardware architecture) hierarchically. The software is 
 divided into modules for different subtask and is distributed to the microcontrollers and the PC/104. 
 These different modules are a joint controller for each joint (gets as input an angle and sets the joint 
