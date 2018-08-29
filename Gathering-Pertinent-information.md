@@ -436,9 +436,6 @@ Step 10: Connect Servos to the Main-board
  Picture of Connect Servos to the Main-board
 2015-10-04
 
-update the picture1 which is wrong pin assignment.
-
-//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 Place the main-board onto the body-case and use the polymer clay to fix it.
 
@@ -633,9 +630,6 @@ Design of six-legged walking insect robotOur design is inspired by the creature 
 
 
 
-The above DIY projects describes about the process to build a spider bug bot .The way it works .It also describes the various parts used to build an spider bug bot. 
-
-
 * https://www.researchgate.net/publication/279166382_Design_of_Six_Legged_Spider_Robot_and_Evolving_Walking_Algorithms
 
  (PDF about detailed mechanism of bug bot) 
@@ -759,5 +753,13 @@ A simple but smart robot
  (Robot Building for Beginners
  by David Cook)
 
+
+## Design of Six Legged Spider Robot and Evolving Walking Algorithms
+
+  Abstract—In this paper, the development of a legged robot which have needed features for search and rescue operations to access to survivors is aimed. Different walking algorithms are designed  for  this  purpose  and  tested  their  performance. Six-legged  walking  robot  is  affected  by  environmental conditions  thus  encountered  conditions  are  minimized. Additionally, the search team which is exposed to the risk of accidents is reduced and more detailed. The investigation about the  possibility  of  problems  such  as  accident,  battery  life  is largely scaled. Control of robot is provided via communications port  on  computer.  The  legged  robot  inspired  by  spider  is developed  with  the  control  mechanism  and  executes  various walking  behavior. The  effectiveness of the robot is  measured according to the performance on rough terrain through six legs. Functional  algorithms  are  built  for  flexible  motion  against different conditions such as rough terrain, pit. In the same time, the algorithms moving at various speeds related to structure of legs are presented. The robot used in  the project is called as TKSPIDER1 which has three servo motors in each leg.  Index  Terms—Spider  robots,  mobile  robots,  Hekxapod, search and rescue.   I.  INTRODUCTION Important developments have been occurred in the history of  science  and  technology. Among them,  the  concept  and applications  of  robots  with  each  passing year  are  a larger place.    Speed and economic advantages in daily life and industrial applications have increased the use of robots day by day.  The  robot  is  an  electromechanical  system  which  is capable  of  autonomous  or  preprogrammed  tasks.  Robots independently  can  also  operate  under  the  control  of  a computer  program  such  as  can  be  directly  operated  by operator. Six-legged robots can be used as search and rescue robots, space robots and  discover robots. In  these fields, hexapod robots present opportunities as having small size and practical mobility.  When  viewed  from  this  perspective,  six-legged walking robot can be easily scroll by produced algorithms in all types of terrain is an advantage. The acceptable number of legs and the ability to move provide more controlled balance to the robot when compared to the majority of multi-legged robots. RHEX robot is the best known in multi legged robots [1].  Manuscript received  September 15, 2014; revised December 9, 2014.  This work was supported in part by the  Selcuk University under project BAP-14701684.  The  authors  are  with  the  Department  of  Electrical  and  Electronics Engineering,  Selcuk  University,  42075,  Konya,  Turkey    (tel.: +90-332-223-3726;  fax:  +90-332-241-0635;  e-mail: tolgakarakurt@gmail.com,  durdu.1@selcuk.edu.tr, nyilmaz@selcuk.edu.tr). RHEX is high performance six legged robot that does not include more complicated mechanism in structure (see Fig. 1). Lauron III was built by FZI (Forschungszentrum Informatik). Each  leg  of  the  robot  has  three  degrees  of  freedom  and provided with a three-axis force sensor. The robot contains 12 actuators which each has a current sensor that can be used to detect forces opposing to its movement as shown in Fig. 2 [2]. Also  Genghis  robot  was  designed  by  MIT(Massachusets Institute of Technology) and each leg of the  Genghis robot has 1 degree of freedom(DOF), the control of system was performed  with  totally  6  motor,  as  shown  in  Fig.  3. TKSPIDER1 is also shown in Fig. 4.   Fig. 1. Rhex [1].   Fig. 2. LauronIII [2].   Fig. 3. Genghis [3].  Mobile  robots  should  be  efficient  about  their  power resources and high performance. Also for this purpose, weight of the materials used in the structure and control elements should be considered. Use the minimum number of actuator and suitable mechanism design may be a few of them. On the Design of Six Legged Spider Robot and Evolving Walking Algorithms Tolga Karakurt, Akif Durdu, and Nihat Yilmaz International Journal of Machine Learning and Computin   other  hand,  walking  algorithms  have  been  developed  for functional and flexibility control of robot. Thus, robot can be adapted to the environmental conditions in encountered cases and be able to proceed without stopping to the target. Without being trapped in a certain limit to be able to move more easily is one of basic steps to achieve to main purpose. In this case, needed the velocity is obtained via walking algorithms due to the velocity of robot may vary according to gaits.   Fig. 4. TKSPIDER1.  II.  D  TKSPIDER1’s mechanical structure was comprised rigid material and symmetrically arranged similar six legs [4]. A. Body One-piece that constituting the main body is lightweight composite materials. It is comfortable and cost material in terms of processability. Dimensions of robots are 26 cm long, 16 cm wide and 0.3 cm thick. The legs are fixed at opposite points to the body to keep center on gravity at midpoint of body.  As  this  is  important,  while  moving,  robot  had continuously balance itself. Ultrasonic sensor, the battery and the power switch is embedded to the front of body and two control circuits, camera and bluetooth module to left portion .
+
+(PDF) Design of Six Legged Spider Robot and.... Available from: https://www.researchgate.net/publication/279166382_Design_of_Six_Legged_Spider_Robot_and_Evolving_Walking_Algorithms [accessed Aug 29 2018].
+
+(PDF) Design of Six Legged Spider Robot and.... Available from: https://www.researchgate.net/publication/279166382_Design_of_Six_Legged_Spider_Robot_and_Evolving_Walking_Algorithms [accessed Aug 29 2018].
 
 * ![bug bot with attached battery](http://nxtprograms.com/spider/DCP_7536.JPG)
