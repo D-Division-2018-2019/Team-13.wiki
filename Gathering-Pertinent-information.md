@@ -380,3 +380,5 @@ A simple but smart robot
  (Robot Building for Beginners
  by David Cook)
 
+
+* ![bug bot with attached battery](http://nxtprograms.com/spider/DCP_7536.JPG)
