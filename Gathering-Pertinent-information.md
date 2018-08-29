@@ -728,6 +728,7 @@ can you make a body of 7cm width
 None
 moldyflyer
 Question 6 months ago on Introduction
+![bug mechanism](https://cdn.instructables.com/F72/INQV/IEB8CTZR/F72INQVIEB8CTZR.LARGE.jpg?auto=webp&crop=3:2)
 
 AnswerUpvote
 hi ,I like your robot design very much but I want to make hexapod so if you can help me, please make the body design for placenment of 6 legs . I had made hexapod using ruler but it is not that much effective and accurate so by using your robot design I want to upgrame mine robot if you help me sir
