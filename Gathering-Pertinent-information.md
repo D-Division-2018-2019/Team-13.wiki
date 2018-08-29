@@ -191,6 +191,566 @@ When the armature of the motor is rotating, the conductors are also cutting the 
 |TOTAL| 1185 |
 
 
+
+Picture of [DIY] Spider Robot(Quad Robot, Quadruped)
+ Picture of [DIY] Spider Robot(Quad Robot, Quadruped)
+ Picture of [DIY] Spider Robot(Quad Robot, Quadruped)
+By RegisHsuhttp://paypal.me/RegisHsuFollow More by
+the author:
+How to Make a Complex Shape 3D Model by SketchUpHandy Power Supply[vPython] Spider Robot Simulator
+About: My Chinese name is 許英豪. My background is Electronic and software engineering. I have over 30 years design experience on the SmartPhone, Tablet and Digital camera. I love DIY! More About RegisHsu »
+If you need extra support from me, it will be better that make some suitable donation to me:
+http://paypal.me/RegisHsu
+
+2017-03-26 update:
+Share the MG90 servo version - http://www.thingiverse.com/thing:2204279
+
+you can download it and build with MG90 servos.
+
+2016-11-1 update:
+
+The all new spider - https://youtu.be/bxJC_vvggIc
+
+2016-04-01 Modify:
+
+Correct the Battery model name and dimension.
+
+2016-01-24 update：
+
+Open the all of design that including the software, Sketchup, EaglePCB, https://github.com/regishsu/SpiderRobot
+
+2015-10-11 upload the PCB layout image file.
+
+2015-10-04 update:
+
+Step 2: schematic pdf file - spider_2015-10-04-open-v2.pdf
+
+Step 10: picture 1.
+
+2015-11-19 update:
+
+Upload the Arduino sketch file which is "special dance" included(step13). Someone who are asking about it, they are interested in it. :-)
+
+-------------------------------------------------------------------------------------------------------------------------------------------------
+
+This is my first project for the 4 legs robot and it took me about 1 year development.
+
+It is a robot that relies on calculations to position servos and pre-programmed sequences of legs.
+
+I'm doing this by handmade way is because of it could be fun and educational for 3D design/printing and robot control.
+
+This is the fourth generation of my design, you can take a look here if you are interested the history.
+
+http://regishsu.blogspot.tw/search/label/0.SpiderR...
+
+2 more projects sharing -
+
+Spider Robot simulator by vPython
+
+https://www.instructables.com/id/vPython-Spider-Rob...
+
+Remote control by bluetooth
+
+https://www.instructables.com/id/DIY-Spider-Robot-P...
+
+Building this project is fun, however, it should take you more time and patient to implement.
+
+If it is a hard job to you, the product comes from Sunfounder might a good choice.
+
+https://www.sunfounder.com/robotic-drone/quadruped/crawling-quadruped-robot-kit.html
+
+Before going to next step, please aware that the soldering tools and 3D printer will be used in this project.
+
+Let's get start and have fun!
+
+Add TipAsk QuestionCommentDownload
+Ad image from BYJU'S
+Learning Is Now Fun with an Interactive App
+Byju's offers personalised learning programs that help students plan their own study sessions based on their proficiency levels. Learn more now.
+
+
+Sponsored by BYJU'S
+
+Step 1: Electrics Parts Preparation
+ Picture of Electrics Parts Preparation
+ Picture of Electrics Parts Preparation
+ Picture of Electrics Parts Preparation
+ Picture of Electrics Parts Preparation 9 More Images
+Here are the parts:
+
+1x Arduino Pro Mini
+
+1x DC-DC(12-5v/3A output)
+
+1x HC-06 Bluetooth module(option)
+
+12x SG90 servo(3DOF for 4 legs)
+
+1x 3000mhA Li battery (DC12300, 90x43x17mm)
+
+1x 12V Jack
+
+1x 680 Ohm 1/4 watt 5% Resistor
+
+1x 3mm Blue LED
+
+1x Tactile Switch
+
+1x 5x7cm perfboard
+
+Some male and female pin headers
+
+Small guage wire(Solid or Stranded)
+
+I believe that these parts are most popular and not expensive. They are just cost me about 2,000 Taiwan dollar.
+
+Add TipAsk QuestionCommentDownload
+Step 2: Make the Main-board
+ Picture of Make the Main-board
+ Picture of Make the Main-board
+ Picture of Make the Main-board 6 More Images
+2015-10-11
+
+upload the PCB layout image file, you should download the zip file would be better.
+
+You can come here for more information about PCB DIY. http://regishsu.blogspot.tw/search/label/0.SpiderR...
+
+******************************************************************
+
+Refer to the schematics file, and place all components like the pictures. you can make the board as small as passable.
+
+The main-board that the last one picture is the newest version, just for you reference.
+
+Here are some tips while you are going to building the PCB:
+
+1. Be sure the output voltage of DC-DC module should be 5v before mount to the perfboard.
+
+2. The servos consume a lot of power, almost 3A in full loading condition. Please use more thick wire for "power" and ground" traces.
+
+3. Do the "open/short" test with the multi-meter for your PCB when you finish the soldering, that is the important process.
+
+4. Using the female pin header instead of solder the modules(Arduino, DC-DC) on the perfboard directly
+
+5. The LED will be on while the "Switch" turns off. Why I design this way is because I would like to check the power source is ok or not when I plug in the power source like battery or something else, it is a simple way for protection..
+
+6. While you see the LED turns on after connect the 12v battery to the board, congratulation!
+
+Attachments
+spider_2015-10-04-open-v2.pdfspider_2015-10-04-open-v2.pdfDownload
+spider_pcb_2015-09.jpg.zipspider_pcb_2015-09.jpg.zipDownload
+Add TipAsk QuestionCommentDownload
+Step 3: Test the Main-board
+ Picture of Test the Main-board
+Test process:
+
+1. Don't plug the DC-DC and Arduino Pro Mini into the main-board
+
+2. connect the battery to the 12v-Jack of main-board
+
+3. Check the LED, if LED turns on, that is a good start.
+
+4. Push the POWER-Switch, the LED should be off.
+
+4. Using the multi-meter to check all of +5V and GND pins are correct
+
+5. Push the POWER-Switch back to turn off the power, the LED turns on
+
+6. Plug the DC-DC and Arduino Pro Mini into the main-board
+
+7. Push the POWER-Switch, the LED turns off, but the LED of Arduino Pro Mini turns on
+
+Then power off, and connect a servo to the first row of Leg1 connectors of main-board(pin2 of Arduino)
+
+upload the "servo_test" code to Arduino and you will see the servo sweeps from 0 - 180 degree.
+
+If you are here without any problem, that is a great progress!
+
+servo_test source code:
+
+Attachments
+servo_test.inoservo_test.inoDownload
+Add TipAsk QuestionCommentDownload
+Step 4: Building the Mechanical Parts - Download 3D STL Files
+ Picture of Building the Mechanical Parts - Download 3D STL Files
+ Picture of Building the Mechanical Parts - Download 3D STL Files
+This step is going to build the robot mechanical parts, you can print the parts by yourself or ask someone who has 3D printer to help you.
+
+I also open the 3D model design which is design by Sketchup Make version and you can modify it with your great idea.
+
+Download the STL file from http://www.thingiverse.com/thing:1009659
+
+Print parts list:
+1x body_d.stl
+
+1x body_u.stl
+
+2x coxa_l.stl
+
+2x coxa_r.stl
+
+2x tibia_l.stl
+
+2x tibia_r.stl
+
+4x femur_1.stl
+
+8x s_hold.stl
+
+Add TipAsk QuestionCommentDownload
+Step 5: 3D Objects Printing
+ Picture of 3D Objects Printing
+ Picture of 3D Objects Printing
+ Picture of 3D Objects Printing
+ Picture of 3D Objects Printing
+And print them out by your 3D printer.
+
+Please check the configuration of 3D printer before start to print because of it will take a long time about 7~8 hours to print them all. Be patient~~~~
+
+There are my print setting:
+
+- The fill density - 15%
+
+- Nozzle - 0.3mm
+
+- Print speed - 65
+
+you can print these parts separate by color group.
+
+Add TipAsk QuestionCommentDownload
+Step 6: Preparing to Assemable
+ Picture of Preparing to Assemable
+tear down the parts and check the objects printing quality, and using the sandpaper to polish the surface to make it looks good.
+
+Refer to here to get more information: http://regishsu.blogspot.tw/2015/07/robot-quadruped-robot-re-design-3-round.html
+
+Add TipAsk QuestionCommentDownload
+Step 7: Assemble the Body
+ Picture of Assemble the Body
+ Picture of Assemble the Body
+Put the battery between the upper body case and lower body case with 4 screws(M3x25mm)
+
+Add TipAsk QuestionCommentDownload
+Step 8: Assemble the Leg
+ Picture of Assemble the Leg
+ Picture of Assemble the Leg
+And, install all of servos with legs parts, one leg comes with 3 servos and 4 screws(M1.6x3mm, or glue it anyway)
+
+Notes: 1. Connect to all parts with screws and servos, but do not install the servo rocker arm in this step 2. Be sure the leg direction, refer to the picture 1 Refer to here to get more information:http://regishsu.blogspot.tw/2015/07/robot-quadrupe...
+
+Add TipAsk QuestionCommentDownload
+Step 9: Integrate 4 Legs to Body
+ Picture of Integrate 4 Legs to Body
+connect all of legs to the body, and check all servos and joints are move smoothly.
+
+Add TipAsk QuestionCommentDownload
+Step 10: Connect Servos to the Main-board
+ Picture of Connect Servos to the Main-board
+ Picture of Connect Servos to the Main-board
+2015-10-04
+
+update the picture1 which is wrong pin assignment.
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+Place the main-board onto the body-case and use the polymer clay to fix it.
+
+And then, refer to the picture, follow the pin number which mark by pink color to connect all servo wire to the main-board, and green color is present the signal direction of servo wire, yellow connect to "S", red to "+", brown to "-".
+
+Be sure the servo of legs should match the pin number of main-board and leg direction, otherwise, the legs will get crazy...
+
+Add TipAsk QuestionCommentDownload
+Step 11: Locate the Initial Position for Legs
+ Picture of Locate the Initial Position for Legs
+This is an important procedure, the install procedure:
+
+1. upload the "legs_init" code to Arduino to activate the servos
+
+2. place the legs as the position shows the picture 1, and install the servo rocker arm with screws.
+
+3. tighten all of the screw
+
+legs_init source code:
+
+Attachments
+legs_init.inolegs_init.inoDownload
+Add TipAsk QuestionCommentDownload
+Step 12: Organize the Wires
+ Picture of Organize the Wires
+Then, organize the wires of the servos to make it great looking.
+
+Now, all of hardware installation was finished.
+
+Add TipAsk QuestionCommentDownload
+Step 13: It Is Showtime!!
+
+It is excited to go this step.
+
+Let's upload the "spider_open_v1" code to Arduino to make it moves!
+
+Please download and install the lib FlexiTimer2 first before do compile the code, http://playground.arduino.cc/Main/FlexiTimer2
+
+you will see the action as following
+
+1. stand up, wait 2 sec
+
+2. step forward 5 steps, wait 2 sec
+
+3. backward 5 steps, wait 2 sec
+
+4. turn right, wait 2 sec
+
+5. turn left, wait 2 sec
+
+6. wave the hand,, wait 2 sec
+
+7. shake the hand, wait 2 sec
+
+8. sit down, wait 2 sec
+
+9. back to 1
+
+Enjoy!
+
+PS. the spider_open_v3 is add an interesting movement of "body dancing"
+
+spider_open_v1 source code:
+
+Attachments
+spider_open_v1.inospider_open_v1.inoDownload
+spider_open_v3.inospider_open_v3.inoDownload
+Add TipAsk QuestionCommentDownload
+Step 14: Do Something Special
+
+ Picture of Do Something Special
+you can add more special feature like change the move speed dynamically with remote control, that will let your robot more attractive.
+
+If you find my design interesting, you could make a small donation:
+http://paypal.me/RegisHsu
+
+Welcome to share the funny gaits or movement.
+
+The remote control
+
+https://www.instructables.com/id/DIY-Spider-Robot-P...
+
+Here are some idea share with you in my blog.
+
+http://regishsu.blogspot.tw/2015/09/robot-quadrupe...
+
+or
+
+Add the IR-detector to detect the obstacle.
+
+http://regishsu.blogspot.tw/2015/08/robot-quadrupe...
+
+or
+
+handmade the PCB
+
+http://regishsu.blogspot.tw/2015/09/robot-quadrupe...
+
+http://regishsu.blogspot.tw/2015/09/robot-quadrupe...
+
+Add TipAsk QuestionCommentDownload
+
+
+29 People Made This Project!
+Hello,I've done my f...-kosminnkosminn made it!https://www.youtube....-Christo VenomChristo Venom made it!use arduino uno -byeung1byeung1 made it!this my quadruped..i...-amzar34amzar34 made it!Thank you! I made it...-gicquelnicolas.1gicquelnicolas.1 made it!Thanks to the availa...-giuseppe_1973giuseppe_1973 made it!what are this?  help...-Christo VenomChristo Venom made it!Hi Regis! Thanks for...-HariFunHariFun made it!I got your points, y...-RegisHsuRegisHsu made it!
+See 20 more that made it
+
+Did you make this project? Share it with us!
+
+I Made It!
+Recommendations
+A Glider made from a Barbecue Skewer
+A Glider made from a Barbecue Skewer
+by JamesWhomsley in Technology
+
+TMP36 Temperature Sensor With Arduino in Tinkercad
+TMP36 Temperature Sensor With Arduino in Tinkercad
+by circuits in Arduino
+
+An LED You Can Blow Out Like a Candle!
+An LED You Can Blow Out Like a Candle!
+by electron_plumber in Arduino
+
+Arduino Class
+Arduino Class
+Arduino Class
+72,028 Enrolled
+
+Tiny Home ContestTiny Home Contest
+Fix It! ContestFix It! Contest
+Metalworking ContestMetalworking Contest
+
+Add Tip
+Ask Question
+Post Comment
+We have a be nice policy.
+Please be positive and constructive.
+
+Add Images
+Post
+379 Discussions
+None
+MahmoudS42
+5 weeks ago
+
+ReplyUpvote
+I made it with a mobile phone cam
+You can watch all project videos here 
+
+
+
+None
+OnurA19
+Question 7 weeks ago
+
+AnswerUpvote
+Hello, can you send a PCB print file?//////// 嗨, 你 能 發送 PCB 打印 文件 嗎?
+
+None
+Xuân An
+Question 8 weeks ago on Step 1
+
+AnswerUpvote
+Hi , I'm wondering if i use pca9685 module instead of using arduino pin because i have some more projects for arduino pin already
+
+But the real point is i don't know the code for pca9685 :) so i hope you can help me
+
+None
+galor-nim
+Question 2 months ago
+
+AnswerUpvote
+Thank you REgisHsu for great project.
+
+My robot is working fine when connected via usb, but NOT when connected to battery.
+
+I use all componant as you recomend.
+
+i.e
+
+Pro Mini Module Atmega328 5V 16M For Arduino
+
+LM2596s Mini 3A DC-DC Converter
+ELEOPTION DC 12V 3000mAh Li-ion DC12300
+
+CFsunbird RC Micro SG90 Servo
+
+What can be the problem?
+
+Please help
+
+
+20180615_100626.jpg
+None
+arvas
+Question 2 months ago
+
+AnswerUpvote
+Hello dear REgisHsu can you send me algorithm and flow diagram of this project to my e mail adress ? yunusarvass@gmail.com thanks
+
+None
+eungyoJ
+2 months ago
+
+ReplyUpvote
+my first run. it's so cute!
+
+
+
+None
+ShubhamG139
+Question 3 months ago
+
+AnswerUpvote
+Sir can I use arduino nano for this project please tell me
+
+None
+crash_pilot
+Question 3 months ago
+
+AnswerUpvote
+Hello, very nice work ! Can u tell what exactly are the dimensions length_a, length_b, etc. and how to measure them ? What of them is coxa, femur and tibia ? Is this measured from pivot-poit to pivot-point ? And for tibia pivot-point to tip ? Is length_side the chassis lentgh from coxa-pivot to coxa-pivot ?
+
+None
+hamda_skate
+4 months ago
+
+ReplyUpvote
+can i use nano shield and nano r3? for replace the mainboard..
+
+None
+manojkumarreddy.2004
+Question 4 months ago
+
+AnswerUpvote
+Hello sir can I use a arduino nano
+
+None
+DavideC72
+Question 4 months ago
+
+AnswerUpvote
+can i use arduino mega 2560?
+
+1 more answer 
+None
+colzilla090
+4 months ago
+
+ReplyUpvote
+The guy who made this pirated it from a company called sunsun. I built this two years ago and posted loads of upgrades an mods to the code..the guys deleted ALL my posts haha. Gonna create my own instructable with BETTER CODE AND INSTRUCTIONS AND BODY STLS. GUYS A MUPPET
+
+None
+DavideC72
+5 months ago
+
+ReplyUpvote
+can i use a breadboard?
+
+None
+AndreasK56
+Question 5 months ago on Step 10
+
+AnswerUpvote
+Hello, please, how is the right pin assignment
+
+F2A0JD6IFBUPP40.LARGE.jpg
+None
+moldyflyer
+Question 6 months ago on Introduction
+
+AnswerUpvote
+can you make a body of 7cm width
+
+None
+moldyflyer
+Question 6 months ago on Introduction
+
+AnswerUpvote
+hi ,I like your robot design very much but I want to make hexapod so if you can help me, please make the body design for placenment of 6 legs . I had made hexapod using ruler but it is not that much effective and accurate so by using your robot design I want to upgrame mine robot if you help me sir
+
+None
+LanceF12
+8 months ago
+
+ReplyUpvote
+Hey,
+
+if anyone else is having trouble with the battery size, I made a customizable thingiverse page to generate just the body (top and bottom) with input for the battery dimensions. Check it out at:
+
+https://www.thingiverse.com/thing:2710855
+
+any feedback is welcome, thanks
+
+2 replies 
+More CommentsPost Comment
+
+
+
+
 # DIY projects:
 ## 1.bug robot:
 
