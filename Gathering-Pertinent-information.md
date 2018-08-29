@@ -145,11 +145,12 @@ An infrared  sensor circuit is one of the basic and popular sensor module in an 
 **IR Sensor Applications:**
 
 IR sensors are used in various Sensor based projects and also in various electronic devices which measures the temperature.
+[Ref.no:3]
 
 ![ir sensor](https://upload.wikimedia.org/wikipedia/commons/d/da/Infrared_Transceiver_Circuit.jpg)
 
                                             [fig.7:IR Sensor]
-
+                                                  Ref.no:4
 
 ## 5.stabilizer bar
  The stabilizer bars are used to stabilize or support the body of the bug bot.A stabilizer bar tries to keep the bot's body flat by moving force from one side of the body to another.If you don't have a stabilizer bar, you tend to have a lot of trouble with body roll in a turn.
@@ -164,6 +165,9 @@ A motor is an electrical machine which converts electrical energy into mechanica
 ![DC motor](https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Transformer3d_col3.svg/1280px-Transformer3d_col3.svg.png)
 
                                                      [fig.9:Motor]
+                                                        Ref.no:1
+https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Transformer3d_col3.svg/1280px-Transformer3d_col3.svg.png
+
 
 **The principle of working of a DC motor**:"whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force". The direction of this force is given by Fleming's left hand rule and it's magnitude is given by F = BIL. Where, B = magnetic flux density, I = current and L = length of the conductor within the magnetic field.
 
@@ -265,7 +269,7 @@ The above DIY projects describes about the process to build a spider bug bot .Th
 2. https://goo.gl/images/YEe1wu
 
  (Published on Dec 5, 2013
- We're back in Adam's cave to check out his latest obsession, a robot spider with incredibly realistic movement. Adam shows off the special box and platform he built to tinker and calibrate the spider, and then sends it crawling around the pool table in his shop. It's not for the arachnophobic!
+ Adam's cave to check out his latest obsession, a robot spider with incredibly realistic movement. Adam shows off the special box and platform he built to tinker and calibrate the spider, and then sends it crawling around the pool table in his shop. It's not for the arachnophobic!)
 
 
 
@@ -280,11 +284,6 @@ The above DIY projects describes about the process to build a spider bug bot .Th
 4.  https://upload.wikimedia.org/wikipedia/commons/d/da/Infrared_Transceiver_Circuit.jpg
 
 (fig.7:IR Transceiver)
-
-5.  https://us.123rf.com/450wm/arogant/arogant1111/arogant111100069/11519454-antikes-wagenrad-aus-holz-und-eisen-ges%C3%A4umten-gemacht-isoliert-%C3%BCber-wei%C3%9Fem-hintergrund.jpg?ver=6
-
-(fig.6:Wheel)
-
 
 
 6.  https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/PnJunction-LED-E.svg/395px-PnJunction-LED-E.svg.png
