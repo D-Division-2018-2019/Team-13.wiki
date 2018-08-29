@@ -122,19 +122,7 @@ A light-emitting diode is a two-lead semiconductor light source. It is a p–n j
 
 ![led diagram](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/PnJunction-LED-E.svg/395px-PnJunction-LED-E.svg.png)
 
-                                            [fig.5:Interior view of LED]
-
-
-### 3.wheels
-Wheel and axle, basic machine component for amplifying force. In its earliest form it was probably used for raising weights or water buckets from wells. I* ts prAn infrared sensor is an electronic instrument that is used to sense certain characteristics of its surroundings. It does this by either emitting or detecting infrared radiation. Infrared sensors are also capable of measuring the heat being emitted by an object and detecting motion.inciple of operation is demonstrated by the large and small gears attached to the same shaft, as shown at A in the illustration.
-
-![wheels](https://us.123rf.com/450wm/arogant/arogant1111/arogant111100069/11519454-antikes-wagenrad-aus-holz-und-eisen-ges%C3%A4umten-gemacht-isoliert-%C3%BCber-wei%C3%9Fem-hintergrund.jpg?ver=6)
-
-                                               [fig.6:Wheels]
-
-
-
-
+                                            [fig.5:Interior vi
 ### 4.IR sensor
 
 An infrared sensor is an electronic instrument that is used to sense certain characteristics of its surroundings. It does this by either emitting or detecting infrared radiation. Infrared sensors are also capable of measuring the heat being emitted by an object and detecting motion.
@@ -570,177 +558,7 @@ TMP36 Temperature Sensor With Arduino in Tinkercad
 TMP36 Temperature Sensor With Arduino in Tinkercad
 by circuits in Arduino
 
-An LED You Can Blow Out Like a Candle!
-An LED You Can Blow Out Like a Candle!
-by electron_plumber in Arduino
-
-Arduino Class
-Arduino Class
-Arduino Class
-72,028 Enrolled
-
-Tiny Home ContestTiny Home Contest
-Fix It! ContestFix It! Contest
-Metalworking ContestMetalworking Contest
-
-Add Tip
-Ask Question
-Post Comment
-We have a be nice policy.
-Please be positive and constructive.
-
-Add Images
-Post
-379 Discussions
-None
-MahmoudS42
-5 weeks ago
-
-ReplyUpvote
-I made it with a mobile phone cam
-You can watch all project videos here 
-
-
-
-None
-OnurA19
-Question 7 weeks ago
-
-AnswerUpvote
-Hello, can you send a PCB print file?//////// 嗨, 你 能 發送 PCB 打印 文件 嗎?
-
-None
-Xuân An
-Question 8 weeks ago on Step 1
-
-AnswerUpvote
-Hi , I'm wondering if i use pca9685 module instead of using arduino pin because i have some more projects for arduino pin already
-
-But the real point is i don't know the code for pca9685 :) so i hope you can help me
-
-None
-galor-nim
-Question 2 months ago
-
-AnswerUpvote
-Thank you REgisHsu for great project.
-
-My robot is working fine when connected via usb, but NOT when connected to battery.
-
-I use all componant as you recomend.
-
-i.e
-
-Pro Mini Module Atmega328 5V 16M For Arduino
-
-LM2596s Mini 3A DC-DC Converter
-ELEOPTION DC 12V 3000mAh Li-ion DC12300
-
-CFsunbird RC Micro SG90 Servo
-
-What can be the problem?
-
-Please help
-
-
-20180615_100626.jpg
-None
-arvas
-Question 2 months ago
-
-AnswerUpvote
-Hello dear REgisHsu can you send me algorithm and flow diagram of this project to my e mail adress ? yunusarvass@gmail.com thanks
-
-None
-eungyoJ
-2 months ago
-
-ReplyUpvote
-my first run. it's so cute!
-
-
-
-None
-ShubhamG139
-Question 3 months ago
-
-AnswerUpvote
-Sir can I use arduino nano for this project please tell me
-
-None
-crash_pilot
-Question 3 months ago
-
-AnswerUpvote
-Hello, very nice work ! Can u tell what exactly are the dimensions length_a, length_b, etc. and how to measure them ? What of them is coxa, femur and tibia ? Is this measured from pivot-poit to pivot-point ? And for tibia pivot-point to tip ? Is length_side the chassis lentgh from coxa-pivot to coxa-pivot ?
-
-None
-hamda_skate
-4 months ago
-
-ReplyUpvote
-can i use nano shield and nano r3? for replace the mainboard..
-
-None
-manojkumarreddy.2004
-Question 4 months ago
-
-AnswerUpvote
-Hello sir can I use a arduino nano
-
-None
-DavideC72
-Question 4 months ago
-
-AnswerUpvote
-can i use arduino mega 2560?
-
-1 more answer 
-None
-colzilla090
-4 months ago
-
-ReplyUpvote
-The guy who made this pirated it from a company called sunsun. I built this two years ago and posted loads of upgrades an mods to the code..the guys deleted ALL my posts haha. Gonna create my own instructable with BETTER CODE AND INSTRUCTIONS AND BODY STLS. GUYS A MUPPET
-
-None
-DavideC72
-5 months ago
-
-ReplyUpvote
-can i use a breadboard?
-
-None
-AndreasK56
-Question 5 months ago on Step 10
-
-AnswerUpvote
-Hello, please, how is the right pin assignment
-
-F2A0JD6IFBUPP40.LARGE.jpg
-None
-moldyflyer
-Question 6 months ago on Introduction
-
-AnswerUpvote
-can you make a body of 7cm width
-
-None
-moldyflyer
-Question 6 months ago on Introduction
-![bug mechanism](https://cdn.instructables.com/F72/INQV/IEB8CTZR/F72INQVIEB8CTZR.LARGE.jpg?auto=webp&crop=3:2)
-
-AnswerUpvote
-hi ,I like your robot design very much but I want to make hexapod so if you can help me, please make the body design for placenment of 6 legs . I had made hexapod using ruler but it is not that much effective and accurate so by using your robot design I want to upgrame mine robot if you help me sir
-
-None
-LanceF12
-8 months ago
-
-ReplyUpvote
-Hey,
-
-if anyone else is having trouble with the battery size, I made a customizable thingiverse page to generate just the body (top and bottom) with input for the battery dimensions. Check it out at:
+having trouble with the battery size, I made a customizable thingiverse page to generate just the body (top and bottom) with input for the battery dimensions. Check it out at:
 
 https://www.thingiverse.com/thing:2710855
 
@@ -820,7 +638,7 @@ The above DIY projects describes about the process to build a spider bug bot .Th
 
 * https://www.researchgate.net/publication/279166382_Design_of_Six_Legged_Spider_Robot_and_Evolving_Walking_Algorithms
 
- Abstract—In this paper, the development of a legged robot which have needed features for search and rescue operations to access to survivors is aimed. Different walking algorithms are designed  for  this  purpose  and  tested  their  performance. Six-legged  walking  robot  is  affected  by  environmental conditions  thus  encountered  conditions  are  minimized. Additionally, the search team which is exposed to the risk of accidents is reduced and more detailed. The investigation about the  possibility  of  problems  such  as  accident,  battery  life  is largely scaled. Control of robot is provided via communications port  on  computer.  The  legged  robot  inspired  by  spider  is developed  with  the  control  mechanism  and  executes  various walking  behavior. The  effectiveness of the robot is  measured according to the performance on rough terrain through six legs. Functional  algorithms  are  built  for  flexible  motion  against different conditions such as rough terrain, pit. In the same time, the algorithms moving at various speeds related to structure of legs are presented. The robot used in  the project is called as TKSPIDER1 which has three servo motors in each leg.  Index  Terms—Spider  robots,  mobile  robots,  Hekxapod, search and rescue.   I.  INTRODUCTION Important developments have been occurred in the history of  science  and  technology. Among them,  the  concept  and applications  of  robots  with  each  passing year  are  a larger place.    Speed and economic advantages in daily life and industrial applications have increased the use of robots day by day.  The  robot  is  an  electromechanical  system  which  is capable  of  autonomous  or  preprogrammed  tasks.  Robots independently  can  also  operate  under  the  control  of  a computer  program  such  as  can  be  directly  operated  by operator. Six-legged robots can be used as search and rescue robots, space robots and  discover robots. In  these fields, hexapod robots present opportunities as having small size and practical mobility.  When  viewed  from  this  perspective,  six-legged walking robot can be easily scroll by produced algorithms in all types of terrain is an advantage. The acceptable number of legs and the ability to move provide more controlled balance to the robot when compared to the majority of multi-legged robots. RHEX robot is the best known in multi legged robots [1].  Manuscript received  September 15, 2014; revised December 9, 2014.  This work was supported in part by the  Selcuk University under project BAP-14701684.  The  authors  are  with  the  Department  of  Electrical  and  Electronics Engineering,  Selcuk  University,  42075,  Konya,  Turkey    (tel.: +90-332-223-3726;  fax:  +90-332-241-0635;  e-mail: tolgakarakurt@gmail.com,  durdu.1@selcuk.edu.tr, nyilmaz@selcuk.edu.tr). RHEX is high performance six legged robot that does not include more complicated mechanism in structure (see Fig. 1). Lauron III was built by FZI (Forschungszentrum Informatik). Each  leg  of  the  robot  has  three  degrees  of  freedom  and provided with a three-axis force sensor. The robot contains 12 actuators which each has a current sensor that can be used to detect forces opposing to its movement as shown in Fig. 2 [2]. Also  Genghis  robot  was  designed  by  MIT(Massachusets Institute of Technology) and each leg of the  Genghis robot has 1 degree of freedom(DOF), the control of system was performed  with  totally  6  motor,  as  shown  in  Fig.  3. TKSPIDER1 is also shown in Fig. 4.   Fig. 1. Rhex [1].   Fig. 2. LauronIII [2].   Fig. 3. Genghis [3].  Mobile  robots  should  be  efficient  about  their  power resources and high performance. Also for this purpose, weight of the materials used in the structure and control elements should be considered. Use the minimum number of actuator and suitable mechanism design may be a few of them. On the Design of Six Legged Spider Robot and Evolving Walking Algorithms Tolga Karakurt, Akif Durdu, and Nihat Yilmaz International Journal of Machine Learning and Computing, V 
+ (PDF about detailed mechanism of bug bot) 
 
 (PDF) Design of Six Legged Spider Robot and.... Available from: https://www.researchgate.net/publication/279166382_Design_of_Six_Legged_Spider_Robot_and_Evolving_Walking_Algorithms [accessed Aug 29 2018].
 
