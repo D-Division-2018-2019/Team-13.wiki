@@ -48,7 +48,7 @@ Identify Clients Objective
 |Operating time|0|***|1|1|1|3|
 |Entertainment|0|0|***|1|1|2|
 |Portability|0|0|0|***|0|1|1|
-|Asthetically pleasing|0|0|0|0|***|         
+|Asthetically pleasing|0|0|0|0|***|0|         
          
 
 **problem definition version 1.1**
