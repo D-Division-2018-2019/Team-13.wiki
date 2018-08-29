@@ -256,122 +256,121 @@ The above DIY projects describes about the process to build a spider bug bot .Th
 ## Refrence
 
 
-* https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Transformer3d_col3.svg/325px-Transformer3d_col3.svg.png
+ 1. https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Transformer3d_col3.svg/325px-Transformer3d_col3.svg.png
 
 (Fig.9:DC motor)
 
 
 
-* https://goo.gl/images/YEe1wu
+2. https://goo.gl/images/YEe1wu
 
-(Published on Dec 5, 2013
-We're back in Adam's cave to check out his latest obsession, a robot spider with incredibly realistic movement. Adam shows off the special box and platform he built to tinker and calibrate the spider, and then sends it crawling around the pool table in his shop. It's not for the arachnophobic!
- )
-
-
-
-* https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
-
-(Infrared IR Sensor Circuit Diagram and Working Principle
-by Tarun Agarwal )
+ (Published on Dec 5, 2013
+ We're back in Adam's cave to check out his latest obsession, a robot spider with incredibly realistic movement. Adam shows off the special box and platform he built to tinker and calibrate the spider, and then sends it crawling around the pool table in his shop. It's not for the arachnophobic!
 
 
 
-* https://upload.wikimedia.org/wikipedia/commons/d/da/Infrared_Transceiver_Circuit.jpg
+
+3.  https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
+
+ (Infrared IR Sensor Circuit Diagram and Working Principle
+ by Tarun Agarwal )
+
+
+
+4.  https://upload.wikimedia.org/wikipedia/commons/d/da/Infrared_Transceiver_Circuit.jpg
 
 (fig.7:IR Transceiver)
 
-* https://us.123rf.com/450wm/arogant/arogant1111/arogant111100069/11519454-antikes-wagenrad-aus-holz-und-eisen-ges%C3%A4umten-gemacht-isoliert-%C3%BCber-wei%C3%9Fem-hintergrund.jpg?ver=6
+5.  https://us.123rf.com/450wm/arogant/arogant1111/arogant111100069/11519454-antikes-wagenrad-aus-holz-und-eisen-ges%C3%A4umten-gemacht-isoliert-%C3%BCber-wei%C3%9Fem-hintergrund.jpg?ver=6
 
 (fig.6:Wheel)
 
 
 
-* https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/PnJunction-LED-E.svg/395px-PnJunction-LED-E.svg.png
+6.  https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/PnJunction-LED-E.svg/395px-PnJunction-LED-E.svg.png
 
 (fig.5:Interior view of LED)
 
 
 
-* https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/LED%2C_5mm%2C_green_%28en%29.svg/432px-LED%2C_5mm%2C_green_%28en%29.svg.png
+7.  https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/LED%2C_5mm%2C_green_%28en%29.svg/432px-LED%2C_5mm%2C_green_%28en%29.svg.png
 
-(fig.4:LED)
+ (fig.4:LED)
 
 
 
-* https://upload.wikimedia.org/wikipedia/commons/0/0f/Clone-Arduino-nano.jpg
+8.  https://upload.wikimedia.org/wikipedia/commons/0/0f/Clone-Arduino-nano.jpg
 
 (fig.3:Ardino nano microcontroller)
 
 
 
-*https://farm6.static.flickr.com/5214/5422686531_d03a604389_b.jpg 
+9. https://farm6.static.flickr.com/5214/5422686531_d03a604389_b.jpg 
 
 (fig.1:Spider bug bot)
 
 
 
-* https://en.wikipedia.org/wiki/Microcontroller
+10.  https://en.wikipedia.org/wiki/Microcontroller
 
 (Microcontroller definition :From Wikipedia, the free encyclopedia)
 
-* https://upload.wikimedia.org/wikipedia/commons/a/a9/Alfetta_front_suspension_antiroll.jpg
+11.  https://upload.wikimedia.org/wikipedia/commons/a/a9/Alfetta_front_suspension_antiroll.jpg
 
-(fig.8:Stabilizer bar)
+ (fig.8:Stabilizer bar)
 
 
 
-* https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Transformer3d_col3.svg/1280px-Transformer3d_col3.svg.png
+12.  https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Transformer3d_col3.svg/1280px-Transformer3d_col3.svg.png
 
 (fig.9:DC motor)
 
 
 
-*https://2.bp.blogspot.com/-LQ82_vbXsos/Uwl6nP7xZbI/AAAAAAAAAfA/8T76bjDuzkY/s1600/back-emf.png
+13. https://2.bp.blogspot.com/-LQ82_vbXsos/Uwl6nP7xZbI/AAAAAAAAAfA/8T76bjDuzkY/s1600/back-emf.png
 
 (fig.10:Motor circuit diagram)
 
 
 
-* https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html 
+14.  https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html 
 
-(How A DC Motor Works?
-By Kiran Daware )
+ (How A DC Motor Works?
+ By Kiran Daware )
 
 
 
-* http://www2.cs.siu.edu/~hexmoor/classes/CS404-S09/RobotLocomotion.pdf
+15.  http://www2.cs.siu.edu/~hexmoor/classes/CS404-S09/RobotLocomotion.pdf
 
 (Principles of robot locomotion 
- 
-Bt:Sven Böttcher )
+  Bt:Sven Böttcher )
 
 
 
 
-* https://www.instructables.com/id/How-to-Make-a-Tiny-Bug-Robot-at-Home/
+16.  https://www.instructables.com/id/How-to-Make-a-Tiny-Bug-Robot-at-Home/
 
 (DIY project 1)
-HOW TO MAKE A TINY BUG ROBOT AT HOME
-By Techgenie in Technology Electronics
+ HOW TO MAKE A TINY BUG ROBOT AT HOME
+ By Techgenie in Technology Electronics
 
 
 
-* https://www.popsci.com/sites/popsci.com/files/styles/655_1x_/public/opener_bug-bot.jpg?itok=JVMx3GiF&fc=37,27
+17.  https://www.popsci.com/sites/popsci.com/files/styles/655_1x_/public/opener_bug-bot.jpg?itok=JVMx3GiF&fc=37,27
 
-(fig.12:Animal robot)
-(DIY project 2)
+ (fig.12:Animal robot)
+ (DIY project 2)
 
 
 
-* https://www.popsci.com/build-an-obstacle-dodging-bug-bot
+18.  https://www.popsci.com/build-an-obstacle-dodging-bug-bot
 
 (Build An Obstacle-Dodging Bug Bot
 A simple but smart robot
-By Sean Michael Ragan  May 20, 2016)
+ By Sean Michael Ragan  May 20, 2016)
 
 
-* https://www.goodreads.com/book/show/122299.Robot_Building_for_Beginners
-(Robot Building for Beginners
-by David Cook)
+19.  https://www.goodreads.com/book/show/122299.Robot_Building_for_Beginners
+ (Robot Building for Beginners
+ by David Cook)
 
