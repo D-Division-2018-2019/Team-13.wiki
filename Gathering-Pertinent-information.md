@@ -162,6 +162,7 @@ https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Transformer3d_col3.svg
 When the armature of the motor is rotating, the conductors are also cutting the magnetic flux lines  and hence according to the Faraday's law of electromagnetic induction, an emf inducThe circuit diagram below illustrates the direction of the back emf and armature current. Magnitude of Back emf can be given by the emf equation of DC generator.es in the armature conductors. The direction of this induced emf is such that it opposes the armature current (Ia) .
 
 ![motor circuit diagram](https://2.bp.blogspot.com/-LQ82_vbXsos/Uwl6nP7xZbI/AAAAAAAAAfA/8T76bjDuzkY/s1600/back-emf.png)
+
                                        [fig.10:Motor circuit diagram]
 
 ### Cost Estimation:
@@ -249,25 +250,21 @@ https://www.sunfounder.com/robotic-drone/quadruped/crawling-quadruped-robot-kit.
 
 Before going to next step, please aware that the soldering tools and 3D printer will be used in this project.
 
-Let's get start and have fun!
 
-Add TipAsk QuestionCommentDownload
-Ad image from BYJU'S
-Learning Is Now Fun with an Interactive App
-Byju's offers personalised learning programs that help students plan their own study sessions based on their proficiency levels. Learn more now.
+
 
 
 Sponsored by BYJU'S
 
-Step 1: Electrics Parts Preparation
+## Step 1: Electrics Parts Preparation
+
  Picture of Electrics Parts Preparation
- Picture of Electrics Parts Preparation
- Picture of Electrics Parts Preparation
- Picture of Electrics Parts Preparation 9 More Images
+ 
 Here are the parts:
 
 ![part:1](https://cdn.instructables.com/FBU/QPQF/IEB8CXEY/FBUQPQFIEB8CXEY.LARGE.jpg?auto=webp&crop=3:2)
-                          [fig 11:Aurdino pro mini]
+
+                               [fig 11:Aurdino pro mini]
 
 ![part:2](https://cdn.instructables.com/F4B/KN7I/IEQY7KPI/F4BKN7IIEQY7KPI.LARGE.jpg?auto=webp&width=400&crop=3:2)
 
@@ -301,7 +298,7 @@ Small guage wire(Solid or Stranded)
 I believe that these parts are most popular and not expensive. They are just cost me about 2,000 Taiwan dollar.
 
 
-Step 2: Make the Main-board
+## Step 2: Make the Main-board
 
 ![main board](https://cdn.instructables.com/FXJ/0P2K/IEFZUNSS/FXJ0P2KIEFZUNSS.LARGE.jpg?auto=webp&width=524)
 
@@ -309,14 +306,12 @@ Step 2: Make the Main-board
                                
  Picture of Make the Main-board
  Picture of Make the Main-board
- Picture of Make the Main-board 6 More Images
-2015-10-11
 
 upload the PCB layout image file, you should download the zip file would be better.
 
 You can come here for more information about PCB DIY. http://regishsu.blogspot.tw/search/label/0.SpiderR...
 
-******************************************************************
+
 
 Refer to the schematics file, and place all components like the pictures. you can make the board as small as passable.
 
@@ -341,12 +336,15 @@ Here are some tips while you are going to building the PCB:
 
                                     [fig:3D printed parts]
 
-Attachments
-spider_2015-10-04-open-v2.pdfspider_2015-10-04-open-v2.pdfDownload
-spider_pcb_2015-09.jpg.zipspider_pcb_2015-09.jpg.zipDownload
-Add TipAsk QuestionCommentDownload
-Step 3: Test the Main-board
- Picture of Test the Main-board
+**Attachments**
+* spider_2015-10-04-open-v2.pdfspider_2015-10-04-open-v2.pdfDownload
+* spider_pcb_2015-09.jpg.zipspider_pcb_2015-09.jpg.zipDownload
+
+
+
+## Step 3: Test the Main-board
+
+
 Test process:
 
 1. Don't plug the DC-DC and Arduino Pro Mini into the main-board
@@ -373,12 +371,13 @@ If you are here without any problem, that is a great progress!
 
 servo_test source code:
 
-Attachments
-servo_test.inoservo_test.inoDownload
-Add TipAsk QuestionCommentDownload
-Step 4: Building the Mechanical Parts - Download 3D STL Files
- Picture of Building the Mechanical Parts - Download 3D STL Files
- Picture of Building the Mechanical Parts - Download 3D STL Files
+**Attachments**
+
+* servo_test.inoservo_test.inoDownload
+*  TipAsk QuestionCommentDownload
+
+## Step 4: Building the Mechanical Parts - Download 3D STL Files
+ 
 This step is going to build the robot mechanical parts, you can print the parts by yourself or ask someone who has 3D printer to help you.
 
 I also open the 3D model design which is design by Sketchup Make version and you can modify it with your great idea.
@@ -402,12 +401,10 @@ Print parts list:
 
 8x s_hold.stl
 
-Add TipAsk QuestionCommentDownload
-Step 5: 3D Objects Printing
- Picture of 3D Objects Printing
- Picture of 3D Objects Printing
- Picture of 3D Objects Printing
- Picture of 3D Objects Printing
+
+## Step 5: 3D Objects Printing
+
+
 And print them out by your 3D printer.
 
 Please check the configuration of 3D printer before start to print because of it will take a long time about 7~8 hours to print them all. Be patient~~~~
@@ -422,42 +419,39 @@ There are my print setting:
 
 you can print these parts separate by color group.
 
-Add TipAsk QuestionCommentDownload
-Step 6: Preparing to Assemable
- Picture of Preparing to Assemable
+##  Step 6: Preparing to Assemable
+ 
 tear down the parts and check the objects printing quality, and using the sandpaper to polish the surface to make it looks good.
 
-Refer to here to get more information: http://regishsu.blogspot.tw/2015/07/robot-quadruped-robot-re-design-3-round.html
+* Refer to here to get more information: http://regishsu.blogspot.tw/2015/07/robot-quadruped-robot-re-design-3-round.html
 
-Add TipAsk QuestionCommentDownload
-Step 7: Assemble the Body
- Picture of Assemble the Body
- Picture of Assemble the Body
+
+## Step 7: Assemble the Body
+
 Put the battery between the upper body case and lower body case with 4 screws(M3x25mm)
 
-Add TipAsk QuestionCommentDownload
-Step 8: Assemble the Leg
- Picture of Assemble the Leg
- Picture of Assemble the Leg
+![assembly of the body](https://cdn.instructables.com/F09/GO9W/IEB87QGY/F09GO9WIEB87QGY.LARGE.jpg?auto=webp&width=600&crop=3:2)
+
+## Step 8: Assemble the Leg
+
 And, install all of servos with legs parts, one leg comes with 3 servos and 4 screws(M1.6x3mm, or glue it anyway)
 
 Notes: 1. Connect to all parts with screws and servos, but do not install the servo rocker arm in this step 2. Be sure the leg direction, refer to the picture 1 Refer to here to get more information:http://regishsu.blogspot.tw/2015/07/robot-quadrupe...
 
-Add TipAsk QuestionCommentDownload
-Step 9: Integrate 4 Legs to Body
- Picture of Integrate 4 Legs to Body
+## Step 9: Integrate 4 Legs to Body
+
+
 connect all of legs to the body, and check all servos and joints are move smoothly.
 
 
-Step 10: Connect Servos to the Main-board
+## Step 10: Connect Servos to the Main-board
 
 ![joining parts](https://cdn.instructables.com/FMC/CV5P/IEB87QH7/FMCCV5PIEB87QH7.LARGE.jpg?auto=webp&crop=3:2)
 
                                       [fig:integrating parts]
 
  Picture of Connect Servos to the Main-board
- Picture of Connect Servos to the Main-board
-2015-10-04
+ 
 
 
 Place the main-board onto the body-case and use the polymer clay to fix it.
@@ -466,8 +460,10 @@ And then, refer to the picture, follow the pin number which mark by pink color t
 
 Be sure the servo of legs should match the pin number of main-board and leg direction, otherwise, the legs will get crazy...
 
-Add TipAsk QuestionCommentDownload
-Step 11: Locate the Initial Position for Legs
+
+## Step 11: Locate the Initial Position for Legs
+![locate initial position of legs](https://cdn.instructables.com/F70/5FJV/IEEOJOW6/F705FJVIEEOJOW6.LARGE.jpg?auto=webp&crop=3:2)
+
  Picture of Locate the Initial Position for Legs
 This is an important procedure, the install procedure:
 
@@ -479,10 +475,12 @@ This is an important procedure, the install procedure:
 
 legs_init source code:
 
-Attachments
-legs_init.inolegs_init.inoDownload
-Add TipAsk QuestionCommentDownload
-Step 12: Organize the Wires
+**Attachments**
+* legs_init.inolegs_init.inoDownload
+
+## Step 12: Organize the Wires
+![organizing wire](https://cdn.instructables.com/FZL/XC5M/IEEOJTYZ/FZLXC5MIEEOJTYZ.LARGE.jpg?auto=webp&crop=3:2)
+
  Picture of Organize the Wires
 Then, organize the wires of the servos to make it great looking.
 
@@ -517,17 +515,16 @@ you will see the action as following
 
 9. back to 1
 
-Enjoy!
 
 PS. the spider_open_v3 is add an interesting movement of "body dancing"
 
 spider_open_v1 source code:
 
-Attachments
-spider_open_v1.inospider_open_v1.inoDownload
-spider_open_v3.inospider_open_v3.inoDownload
-Add TipAsk QuestionCommentDownload
-Step 14: Do Something Special
+**Attachments**
+* spider_open_v1.inospider_open_v1.inoDownload
+* spider_open_v3.inospider_open_v3.inoDownload
+
+## Step 14: Do Something Special
 
  Picture of Do Something Special
 you can add more special feature like change the move speed dynamically with remote control, that will let your robot more attractive.
@@ -559,33 +556,19 @@ http://regishsu.blogspot.tw/2015/09/robot-quadrupe...
 
 http://regishsu.blogspot.tw/2015/09/robot-quadrupe...
 
-Add TipAsk QuestionCommentDownload
 
 
-29 People Made This Project!
-Hello,I've done my f...-kosminnkosminn made it!https://www.youtube....-Christo VenomChristo Venom made it!use arduino uno -byeung1byeung1 made it!this my quadruped..i...-amzar34amzar34 made it!Thank you! I made it...-gicquelnicolas.1gicquelnicolas.1 made it!Thanks to the availa...-giuseppe_1973giuseppe_1973 made it!what are this?  help...-Christo VenomChristo Venom made it!Hi Regis! Thanks for...-HariFunHariFun made it!I got your points, y...-RegisHsuRegisHsu made it!
-See 20 more that made it
-
-Did you make this project? Share it with us!
-
-I Made It!
-Recommendations
-A Glider made from a Barbecue Skewer
-A Glider made from a Barbecue Skewer
-by JamesWhomsley in Technology
-
-TMP36 Temperature Sensor With Arduino in Tinkercad
-TMP36 Temperature Sensor With Arduino in Tinkercad
-by circuits in Arduino
 
 having trouble with the battery size, I made a customizable thingiverse page to generate just the body (top and bottom) with input for the battery dimensions. Check it out at:
 
 https://www.thingiverse.com/thing:2710855
 
-any feedback is welcome, thanks
 
-2 replies 
-More CommentsPost Comment
+(PDF) Design of Six Legged Spider Robot and.... Available from: https://www.researchgate.net/publication/279166382_Design_of_Six_Legged_Spider_Robot_and_Evolving_Walking_Algorithms [accessed Aug 29 2018].
+
+(PDF) Design of Six Legged Spider Robot and.... Available from: https://www.researchgate.net/publication/279166382_Design_of_Six_Legged_Spider_Robot_and_Evolving_Walking_Algorithms [accessed Aug 29 2018].
+
+
 
 
 
@@ -777,13 +760,6 @@ A simple but smart robot
  by David Cook)
 
 
-## Design of Six Legged Spider Robot and Evolving Walking Algorithms
-
-  Abstract—In this paper, the development of a legged robot which have needed features for search and rescue operations to access to survivors is aimed. Different walking algorithms are designed  for  this  purpose  and  tested  their  performance. Six-legged  walking  robot  is  affected  by  environmental conditions  thus  encountered  conditions  are  minimized. Additionally, the search team which is exposed to the risk of accidents is reduced and more detailed. The investigation about the  possibility  of  problems  such  as  accident,  battery  life  is largely scaled. Control of robot is provided via communications port  on  computer.  The  legged  robot  inspired  by  spider  is developed  with  the  control  mechanism  and  executes  various walking  behavior. The  effectiveness of the robot is  measured according to the performance on rough terrain through six legs. Functional  algorithms  are  built  for  flexible  motion  against different conditions such as rough terrain, pit. In the same time, the algorithms moving at various speeds related to structure of legs are presented. The robot used in  the project is called as TKSPIDER1 which has three servo motors in each leg.  Index  Terms—Spider  robots,  mobile  robots,  Hekxapod, search and rescue.   I.  INTRODUCTION Important developments have been occurred in the history of  science  and  technology. Among them,  the  concept  and applications  of  robots  with  each  passing year  are  a larger place.    Speed and economic advantages in daily life and industrial applications have increased the use of robots day by day.  The  robot  is  an  electromechanical  system  which  is capable  of  autonomous  or  preprogrammed  tasks.  Robots independently  can  also  operate  under  the  control  of  a computer  program  such  as  can  be  directly  operated  by operator. Six-legged robots can be used as search and rescue robots, space robots and  discover robots. In  these fields, hexapod robots present opportunities as having small size and practical mobility.  When  viewed  from  this  perspective,  six-legged walking robot can be easily scroll by produced algorithms in all types of terrain is an advantage. The acceptable number of legs and the ability to move provide more controlled balance to the robot when compared to the majority of multi-legged robots. RHEX robot is the best known in multi legged robots [1].  Manuscript received  September 15, 2014; revised December 9, 2014.  This work was supported in part by the  Selcuk University under project BAP-14701684.  The  authors  are  with  the  Department  of  Electrical  and  Electronics Engineering,  Selcuk  University,  42075,  Konya,  Turkey    (tel.: +90-332-223-3726;  fax:  +90-332-241-0635;  e-mail: tolgakarakurt@gmail.com,  durdu.1@selcuk.edu.tr, nyilmaz@selcuk.edu.tr). RHEX is high performance six legged robot that does not include more complicated mechanism in structure (see Fig. 1). Lauron III was built by FZI (Forschungszentrum Informatik). Each  leg  of  the  robot  has  three  degrees  of  freedom  and provided with a three-axis force sensor. The robot contains 12 actuators which each has a current sensor that can be used to detect forces opposing to its movement as shown in Fig. 2 [2]. Also  Genghis  robot  was  designed  by  MIT(Massachusets Institute of Technology) and each leg of the  Genghis robot has 1 degree of freedom(DOF), the control of system was performed  with  totally  6  motor,  as  shown  in  Fig.  3. TKSPIDER1 is also shown in Fig. 4.   Fig. 1. Rhex [1].   Fig. 2. LauronIII [2].   Fig. 3. Genghis [3].  Mobile  robots  should  be  efficient  about  their  power resources and high performance. Also for this purpose, weight of the materials used in the structure and control elements should be considered. Use the minimum number of actuator and suitable mechanism design may be a few of them. On the Design of Six Legged Spider Robot and Evolving Walking Algorithms Tolga Karakurt, Akif Durdu, and Nihat Yilmaz International Journal of Machine Learning and Computin   other  hand,  walking  algorithms  have  been  developed  for functional and flexibility control of robot. Thus, robot can be adapted to the environmental conditions in encountered cases and be able to proceed without stopping to the target. Without being trapped in a certain limit to be able to move more easily is one of basic steps to achieve to main purpose. In this case, needed the velocity is obtained via walking algorithms due to the velocity of robot may vary according to gaits.   Fig. 4. TKSPIDER1.  II.  D  TKSPIDER1’s mechanical structure was comprised rigid material and symmetrically arranged similar six legs [4]. A. Body One-piece that constituting the main body is lightweight composite materials. It is comfortable and cost material in terms of processability. Dimensions of robots are 26 cm long, 16 cm wide and 0.3 cm thick. The legs are fixed at opposite points to the body to keep center on gravity at midpoint of body.  As  this  is  important,  while  moving,  robot  had continuously balance itself. Ultrasonic sensor, the battery and the power switch is embedded to the front of body and two control circuits, camera and bluetooth module to left portion .
-
-(PDF) Design of Six Legged Spider Robot and.... Available from: https://www.researchgate.net/publication/279166382_Design_of_Six_Legged_Spider_Robot_and_Evolving_Walking_Algorithms [accessed Aug 29 2018].
-
-(PDF) Design of Six Legged Spider Robot and.... Available from: https://www.researchgate.net/publication/279166382_Design_of_Six_Legged_Spider_Robot_and_Evolving_Walking_Algorithms [accessed Aug 29 2018].
 
 20.https://cdn.instructables.com/FBU/QPQF/IEB8CXEY/FBUQPQFIEB8CXEY.LARGE.jpg?auto=webp&crop=3:2
 [fig.11 aurdino pro mini]
