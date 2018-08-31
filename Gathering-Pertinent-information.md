@@ -122,7 +122,7 @@ A light-emitting diode is a two-lead semiconductor light source. It is a p–n j
 
 ![led diagram](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/PnJunction-LED-E.svg/395px-PnJunction-LED-E.svg.png)
 
-                                            [fig.5:Interior vi
+                                            [fig.5:working of LED]
 ### 4.IR sensor
 
 An infrared sensor is an electronic instrument that is used to sense certain characteristics of its surroundings. It does this by either emitting or detecting infrared radiation. Infrared sensors are also capable of measuring the heat being emitted by an object and detecting motion.
