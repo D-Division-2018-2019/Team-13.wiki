@@ -266,6 +266,14 @@ Step 1: Electrics Parts Preparation
  Picture of Electrics Parts Preparation 9 More Images
 Here are the parts:
 
+![part:1](https://cdn.instructables.com/FBU/QPQF/IEB8CXEY/FBUQPQFIEB8CXEY.LARGE.jpg?auto=webp&crop=3:2)
+                          [fig 11:Aurdino pro mini]
+
+![part:2](https://cdn.instructables.com/F4B/KN7I/IEQY7KPI/F4BKN7IIEQY7KPI.LARGE.jpg?auto=webp&width=400&crop=3:2)
+
+                                           [fig 12:DC/DC]
+
+
 1x Arduino Pro Mini
 
 1x DC-DC(12-5v/3A output)
@@ -292,8 +300,13 @@ Small guage wire(Solid or Stranded)
 
 I believe that these parts are most popular and not expensive. They are just cost me about 2,000 Taiwan dollar.
 
-Add TipAsk QuestionCommentDownload
+
 Step 2: Make the Main-board
+
+![main board](https://cdn.instructables.com/FXJ/0P2K/IEFZUNSS/FXJ0P2KIEFZUNSS.LARGE.jpg?auto=webp&width=524)
+
+                                       [fig:main board]
+                               
  Picture of Make the Main-board
  Picture of Make the Main-board
  Picture of Make the Main-board 6 More Images
@@ -322,6 +335,11 @@ Here are some tips while you are going to building the PCB:
 5. The LED will be on while the "Switch" turns off. Why I design this way is because I would like to check the power source is ok or not when I plug in the power source like battery or something else, it is a simple way for protection..
 
 6. While you see the LED turns on after connect the 12v battery to the board, congratulation!
+
+
+![part:5](https://cdn.instructables.com/FJ8/1MC3/IEB87LCA/FJ81MC3IEB87LCA.LARGE.jpg?auto=webp&width=900&crop=3:2)
+
+                                    [fig:3D printed parts]
 
 Attachments
 spider_2015-10-04-open-v2.pdfspider_2015-10-04-open-v2.pdfDownload
@@ -430,8 +448,13 @@ Step 9: Integrate 4 Legs to Body
  Picture of Integrate 4 Legs to Body
 connect all of legs to the body, and check all servos and joints are move smoothly.
 
-Add TipAsk QuestionCommentDownload
+
 Step 10: Connect Servos to the Main-board
+
+![joining parts](https://cdn.instructables.com/FMC/CV5P/IEB87QH7/FMCCV5PIEB87QH7.LARGE.jpg?auto=webp&crop=3:2)
+
+                                      [fig:integrating parts]
+
  Picture of Connect Servos to the Main-board
  Picture of Connect Servos to the Main-board
 2015-10-04
@@ -762,4 +785,5 @@ A simple but smart robot
 
 (PDF) Design of Six Legged Spider Robot and.... Available from: https://www.researchgate.net/publication/279166382_Design_of_Six_Legged_Spider_Robot_and_Evolving_Walking_Algorithms [accessed Aug 29 2018].
 
-* ![bug bot with attached battery](http://nxtprograms.com/spider/DCP_7536.JPG)
+20.https://cdn.instructables.com/FBU/QPQF/IEB8CXEY/FBUQPQFIEB8CXEY.LARGE.jpg?auto=webp&crop=3:2
+[fig.11 aurdino pro mini]
