@@ -69,7 +69,7 @@ _**3. Sensing obstacle**_
 |FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |---------|------|------|------|------|
 |ACCEPTING COMMAND|Wi-Fi|Bluetooth|AUX cable| -   |
-| |![wifi](https://user-images.githubusercontent.com/42497380/45240938-1f3cf900-b308-11e8-9cad-f20ba15884d8.jpg)
+| |![wifi](https://user-images.githubusercontent.com/42497380/45240938-1f3cf900-b308-11e8-9cad-f20ba15884d8.jpg)| |![auxcabel](https://user-images.githubusercontent.com/42497380/45240876-ccfbd800-b307-11e8-9eb3-4b01e9c8f6fa.jpg)
 |	
 |INDICATION|RI- Indication|Sound|LED lights|  R-I indication |	 -    |	
 |MOTION|Klann's mechanism|pantograph leg|Two-link manipulator leg| wheels|
