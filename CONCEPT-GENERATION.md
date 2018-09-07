@@ -28,9 +28,9 @@
 ##  MORPHOLOGICAL CHART
 |FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |---------|------|------|------|------|
-|ACCEPTING COMMAND|Wi-Fi|Bluetooth|AUX cable|    |	
-|INDICATION|RI- Indication|Sound|LED lights|  R-I indication |	     |	
-|LEG MOVEMENT|2-link leg|pantograph leg|Two-link manipulator leg| mammalian leg|
-              
+|ACCEPTING COMMAND|Wi-Fi|Bluetooth|AUX cable| -   |	
+|INDICATION|RI- Indication|Sound|LED lights|  R-I indication |	 -    |	
+|MOTION|Klann's mechanism|pantograph leg|Two-link manipulator leg| wheels|
+|SENSOR|I-R sensor|Ultrsonic sensor| -  |  -  |              
 
 .
