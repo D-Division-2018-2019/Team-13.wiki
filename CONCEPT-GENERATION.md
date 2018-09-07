@@ -71,15 +71,42 @@ _**3. Sensing obstacle**_
 |ACCEPTING COMMAND|Wi-Fi|Bluetooth|AUX cable| -   |	
 |INDICATION|RI- Indication|Sound|LED lights|  R-I indication |	 -    |	
 |MOTION|Klann's mechanism|pantograph leg|Two-link manipulator leg| wheels|
-|SENSOR|I-R sensor|Ultrsonic sensor| -  |  -  |   
+|SENSOR|I-R sensor|Ultrsonic sensor| -  |  -  |  
+
+***
+
+### Concepts: 
 
 ![img-20180907-wa0012](https://user-images.githubusercontent.com/42497380/45236336-31636b00-b2f9-11e8-8413-d8609fda42c9.jpg)
+                    
+
+**[Figure:spider bot with Pantograph mechanism]**
+
+***
+
+
 
 ![img-20180907-wa0006 2](https://user-images.githubusercontent.com/42497380/45236830-9ff4f880-b2fa-11e8-9a43-5151c0ac0bf5.jpg)
 
+
+**[Figure:Spider bot with Two-link manipulator mechanism]**
+
+
+***
+
+
+
 ![img-20180907-wa0009 2](https://user-images.githubusercontent.com/42497380/45236988-1abe1380-b2fb-11e8-9f7e-7f5c79bb805b.jpg)
+                 
+** [Figure:Spider bot with Klann's mechanism ]**
+
+***
+
 
 ![img-20180907-wa0007 2](https://user-images.githubusercontent.com/42497380/45236950-02e68f80-b2fb-11e8-9e6f-018f7766aa57.jpg)
+
+
+**  [Figure:Spider bot with Klann's mechanism with wheels]**
 
 
 
