@@ -21,8 +21,13 @@
 ![fun1](https://user-images.githubusercontent.com/42497380/45232465-24407f00-b2ed-11e8-8d82-481b8528d98a.png)
 
 
+2. Power supply
+![battery](https://user-images.githubusercontent.com/42497380/45232589-87321600-b2ed-11e8-878f-d5d9ed194fb3.png)
 
 
+
+3. Sensing obstacle
+![obstacle](https://user-images.githubusercontent.com/42497380/45232611-9c0ea980-b2ed-11e8-8013-260c2cf195b0.png)
 
 
 
