@@ -11,8 +11,13 @@
 
 
 
+## List of the functions:
+1. Motion of the robot
+2.  Power supply
+3.  Sensing obstacle
 
-
+## Function blocks:
+1. Motion of the Robot
 
 
 
