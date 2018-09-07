@@ -181,9 +181,6 @@ When the armature of the motor is rotating, the conductors are also cutting the 
 
 
 
-Picture of [DIY] Spider Robot(Quad Robot, Quadruped)
- Picture of [DIY] Spider Robot(Quad Robot, Quadruped)
- Picture of [DIY] Spider Robot(Quad Robot, Quadruped)
 By RegisHsuhttp://paypal.me/RegisHsuFollow More by
 the author:
 How to Make a Complex Shape 3D Model by SketchUpHandy Power Supply[vPython] Spider Robot Simulator
@@ -221,8 +218,7 @@ Step 10: picture 1.
 Upload the Arduino sketch file which is "special dance" included(step13). Someone who are asking about it, they are interested in it. :-)
 
 -------------------------------------------------------------------------------------------------------------------------------------------------
-
-This is my first project for the 4 legs robot and it took me about 1 year development.
+project for the 4 legs robot and it took me about 1 year development.
 
 It is a robot that relies on calculations to position servos and pre-programmed sequences of legs.
 
@@ -513,12 +509,7 @@ you will see the action as following
 
 8. sit down, wait 2 sec
 
-9. back to 1
-
-
-PS. the spider_open_v3 is add an interesting movement of "body dancing"
-
-spider_open_v1 source code:
+9. back to 10
 
 **Attachments**
 * spider_open_v1.inospider_open_v1.inoDownload
