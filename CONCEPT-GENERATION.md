@@ -7,6 +7,7 @@
 
 
 ## Black box diagram:
+![blackbox](https://user-images.githubusercontent.com/42497380/45226105-acb62400-b2db-11e8-84e1-83f3fcedac9b.png)
 
 
 
