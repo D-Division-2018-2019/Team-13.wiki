@@ -34,4 +34,4 @@
 |MOTION|Klann's mechanism|pantograph leg|Two-link manipulator leg| wheels|
 |SENSOR|I-R sensor|Ultrsonic sensor| -  |  -  |              
 
-.
+![usecase](https://user-images.githubusercontent.com/42497380/45226289-159d9c00-b2dc-11e8-8895-ef234a559537.png)
