@@ -9,24 +9,45 @@
 ## Black box diagram:
 ![blackbox](https://user-images.githubusercontent.com/42497380/45226105-acb62400-b2db-11e8-84e1-83f3fcedac9b.png)
 
+***
+
+## List of functions:
+
+|Functions|User|Machine|
+|---------|----|-------|
+|Motion|Give command|Accept command |
+|             |Recognise command| 
+|             |Start moving accordingly|
+|    |     |  |
+| | | |
+|sensing obstacle|   |Sense the obstacle|
+|  | | Stop the robot|
+| | |Detect user commands|
+| | |Give indication|
+| |Detect the indication| |
+| |Give command| move accordingly|
 
 
-## List of the functions:
-1. Motion of the robot
-2.  Power supply
-3.  Sensing obstacle
+
+***
+
+
+
+
+
 
 ## Function blocks:
-1. Motion of the Robot
+_**1. Motion of the Robot**_
+
 ![fun1](https://user-images.githubusercontent.com/42497380/45232465-24407f00-b2ed-11e8-8d82-481b8528d98a.png)
 
 
-2. Power supply
+_**2. Power supply**_
 ![battery](https://user-images.githubusercontent.com/42497380/45232589-87321600-b2ed-11e8-878f-d5d9ed194fb3.png)
 
 
 
-3. Sensing obstacle
+_**3. Sensing obstacle**_
 ![obstacle](https://user-images.githubusercontent.com/42497380/45232611-9c0ea980-b2ed-11e8-8013-260c2cf195b0.png)
 
 
@@ -47,3 +68,4 @@
 |SENSOR|I-R sensor|Ultrsonic sensor| -  |  -  |              
 
 ![usecase](https://user-images.githubusercontent.com/42497380/45226289-159d9c00-b2dc-11e8-8895-ef234a559537.png)
+
