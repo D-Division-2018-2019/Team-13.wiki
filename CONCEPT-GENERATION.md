@@ -71,6 +71,8 @@ _**3. Sensing obstacle**_
 |ACCEPTING COMMAND|Wi-Fi|Bluetooth|AUX cable| -   |	
 |INDICATION|RI- Indication|Sound|LED lights|  R-I indication |	 -    |	
 |MOTION|Klann's mechanism|pantograph leg|Two-link manipulator leg| wheels|
+| |![klxcp](https://user-images.githubusercontent.com/42497380/45239740-e69b2080-b303-11e8-8bf3-e0b7838b26c5.jpg)
+| | |
 |SENSOR|I-R sensor|Ultrsonic sensor| -  |  -  |  
 
 ***
