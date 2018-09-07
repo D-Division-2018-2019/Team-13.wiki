@@ -3,7 +3,12 @@
  Design spider bug bot such that cost exceed Rs 4000 which is operated by wireless means.It should be the size of
  15 cubic centimeters by volume,which senses the obstacles at the distance of 5 centimeters.It can move to and fro as well
  left and right,bug bots's eyes can glow.It can used in the insect museum through which we can show basic parts and
- features of various insects,that should be the entertainment to the audience and shuld be asthetically pleasing
+ features of various insects,that should be the entertainment to the audience and shuld be asthetically pleasing.
+
+
+## Black box diagram:
+
+
 
 
 
