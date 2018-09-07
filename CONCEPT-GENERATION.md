@@ -24,10 +24,8 @@
 |FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |---------|------|------|------|------|
 |ACCEPTING COMMAND|Wi-Fi|Bluetooth|AUX cable|    |	
-|INDICATION|RI- Indication||Sound|LED lights|     |	
-|OPERATING MODE|Laptop|	Mobile|Tablets|Remote control|   |
-|SENSORS|IR-sensor|Ultrasonic Sensor|Object Sensor|      |	
-|MOVEMENT|Walking|Bi-pedal walking|Hopping|Rolling|     |
+|INDICATION|RI- Indication|Sound|LED lights|  R-I indication |	     |	
+|LEG MOVEMENT|2-link leg|pantograph leg|Two-link manipulator leg| mammalian leg|
               
 
 .
