@@ -69,12 +69,18 @@ _**3. Sensing obstacle**_
 |FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |---------|------|------|------|------|
 | | | | |
+| | | | |
+|||||
 |ACCEPTING COMMAND|Wi-Fi|Bluetooth|AUX cable| -   |
 | |![wifi](https://user-images.githubusercontent.com/42497380/45240938-1f3cf900-b308-11e8-9cad-f20ba15884d8.jpg)|![bluetooth](https://user-images.githubusercontent.com/42497380/45240880-d6854000-b307-11e8-9346-4ae15bdb7d4b.jpg)|![auxcabel](https://user-images.githubusercontent.com/42497380/45240876-ccfbd800-b307-11e8-9eb3-4b01e9c8f6fa.jpg)|
-| | | | |	
+| | | | |
+| | | |
+| | |	
 |INDICATION|RI- Indication|Sound|LED lights|
 | |![irindi](https://user-images.githubusercontent.com/42497380/45240892-e13fd500-b307-11e8-9bb7-cdff2a04709f.jpg)|![soundeng](https://user-images.githubusercontent.com/42497380/45242407-8315f080-b30d-11e8-8364-20fd4982e823.png)|![led-lights-4](https://user-images.githubusercontent.com/42497380/45240898-e69d1f80-b307-11e8-99e2-26f90ebb10dd.jpg)|
 | | | | |
+| |
+||
 |MOTION|Klann's mechanism|pantograph leg|Two-link manipulator leg| wheels|
 | |![klxcp](https://user-images.githubusercontent.com/42497380/45239740-e69b2080-b303-11e8-8bf3-e0b7838b26c5.jpg)|![panto](https://user-images.githubusercontent.com/42497380/45242734-c3c23980-b30e-11e8-94bc-2ceebeabb872.jpg)|![nnnnn](https://user-images.githubusercontent.com/42497380/45242723-b5741d80-b30e-11e8-8c89-44ea3b982c0b.jpg)|
 | | | | 
