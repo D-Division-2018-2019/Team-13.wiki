@@ -68,7 +68,9 @@ _**3. Sensing obstacle**_
 ##  MORPHOLOGICAL CHART
 |FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |---------|------|------|------|------|
-|ACCEPTING COMMAND|Wi-Fi|Bluetooth|AUX cable| -   |	
+|ACCEPTING COMMAND|Wi-Fi|Bluetooth|AUX cable| -   |
+| |![wifi](https://user-images.githubusercontent.com/42497380/45240938-1f3cf900-b308-11e8-9cad-f20ba15884d8.jpg)
+|	
 |INDICATION|RI- Indication|Sound|LED lights|  R-I indication |	 -    |	
 |MOTION|Klann's mechanism|pantograph leg|Two-link manipulator leg| wheels|
 | |![klxcp](https://user-images.githubusercontent.com/42497380/45239740-e69b2080-b303-11e8-8bf3-e0b7838b26c5.jpg)
