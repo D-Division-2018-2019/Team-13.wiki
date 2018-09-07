@@ -6,6 +6,8 @@
  features of various insects,that should be the entertainment to the audience and shuld be asthetically pleasing.
 
 
+***
+
 ## Black box diagram:
 ![blackbox](https://user-images.githubusercontent.com/42497380/45226105-acb62400-b2db-11e8-84e1-83f3fcedac9b.png)
 
@@ -51,12 +53,16 @@ _**3. Sensing obstacle**_
 ![obstacle](https://user-images.githubusercontent.com/42497380/45232611-9c0ea980-b2ed-11e8-8013-260c2cf195b0.png)
 
 
+***
 
-## Glass box:
+
+## Glass box representation:
 ![glassbox](https://user-images.githubusercontent.com/42497380/45234006-1b9e7780-b2f2-11e8-809b-bc78365dfba1.png)
 
 
 
+
+***
 
 
 ##  MORPHOLOGICAL CHART
@@ -65,7 +71,11 @@ _**3. Sensing obstacle**_
 |ACCEPTING COMMAND|Wi-Fi|Bluetooth|AUX cable| -   |	
 |INDICATION|RI- Indication|Sound|LED lights|  R-I indication |	 -    |	
 |MOTION|Klann's mechanism|pantograph leg|Two-link manipulator leg| wheels|
-|SENSOR|I-R sensor|Ultrsonic sensor| -  |  -  |              
+|SENSOR|I-R sensor|Ultrsonic sensor| -  |  -  |   
 
+
+***
+           
+## Use case diagram:
 ![usecase](https://user-images.githubusercontent.com/42497380/45226289-159d9c00-b2dc-11e8-8895-ef234a559537.png)
 
