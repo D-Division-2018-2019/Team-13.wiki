@@ -18,6 +18,7 @@
 
 ## Function blocks:
 1. Motion of the Robot
+![fun1](https://user-images.githubusercontent.com/42497380/45232465-24407f00-b2ed-11e8-8d82-481b8528d98a.png)
 
 
 
