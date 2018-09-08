@@ -565,6 +565,32 @@ https://www.thingiverse.com/thing:2710855
 As the wheels are ineffective on rough and rocky areas, therefore robot with legs provided with klann mechanism is beneficial for advanced walking vehicles. It can step over curbs, climb stairs or travel areas that are currently not accessible with wheels. The most important benefit of this mechanism is that, it does not require microprocessor control or large amount of actuator mechanisms. In this mechanism links are connected by pivot joints and convert the rotating motion of the crank into the movement of foot similar to that of animal walking. The proportions of each of the links in the mechanism are defined to optimize the linearity of the foot for one-half of the rotation of the crank. The remaining rotation of the crank allows the foot to be raised to a predetermined height before returning to the starting position and repeating the cycle. Two of these linkages coupled together at the crank and one-half cycle out of phase with each other will allow the frame of a vehicle to travel parallel to the ground. This project is useful in hazardous material handling, clearing minefields, or secures an area without putting anyone at risk. The military, law enforcement, Explosive Ordinance Disposal units, and private security firms could also benefit from applications of mechanical spider. It would perform very well as a platform with the ability to handle stairs and other obstacles to wheeled or tracked vehicles.
 
 
+## Pentagraph Leg
+A pentagraph, or five-bar mechanism, has been used in other robotic applications to
+provide mechanical transparency of a linkage structure. By situating the actuators at a
+central base and using light members, the dynamic effects of the mechanism can be
+minimized while still providing structural rigidity. An adaptation of this technology to
+legged robots is shown in figure below. The planar five-bar mechanism could be used to
+position the leg shaft in a plane. The shaft or the entire leg platform could then be
+controlled to provide motion in the third axis.
+One of the major drawbacks of this arrangement is the high degree of coupling of the
+motion. It is not possible to move the position of the end effecter in a particular direction
+without moving at least two motors simultaneously. This complicates the control
+algorithm necessary to move the leg.
+
+
+## Two-Link Manipulator Leg Design
+Actuation of the remote joint is accomplished using a lead screw and the new leg
+configuration is shown in figure below. The measured quantity at the knee joint is the
+angle ‘θ ’ while the controlled element is the length ‘λ ’. For small changes, the
+relationship between these two quantities, as shown in the figure, holds true. Since the
+controller will be updating its control signal at a high rate, this approximation is
+sufficient.
+Accurate calculation of the foot position will be necessary when precise foot placement is
+critical, such as when the robot is navigating in rough or otherwise uncertain terrain. If
+the robot is given the ability to select its foot placements it must be able to move the leg
+to the appropriate configuration. The position of the end effecter in space (in this case the
+
 
 # DIY projects:
 ## 1.bug robot:
