@@ -76,7 +76,7 @@ _**3. Sensing obstacle**_
 | | | | |
 | | | |
 | | |	
-|INDICATION|RI- Indication|Sound|LED lights|
+|INDICATION|IR- Indication|Sound|LED lights|
 | |![irindi](https://user-images.githubusercontent.com/42497380/45240892-e13fd500-b307-11e8-9bb7-cdff2a04709f.jpg)|![soundeng](https://user-images.githubusercontent.com/42497380/45242407-8315f080-b30d-11e8-8364-20fd4982e823.png)|![led-lights-4](https://user-images.githubusercontent.com/42497380/45240898-e69d1f80-b307-11e8-99e2-26f90ebb10dd.jpg)|
 | | | | |
 | |
