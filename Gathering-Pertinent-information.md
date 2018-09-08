@@ -5,7 +5,7 @@ The bots were buid by tech firm  EPFL in lausanne switerzland ,and the research 
  Robert Wood, leader of Harvard’s robotic-fly project and a professor at the university’s school of engineering and applied sciences.
 After more than seven years of work studying flight dynamics and improving various parts, Wood’s fly finally took off this spring. “When I got the fly to take off, I was literally jumping up and down in the lab,” he says.
 
-Other researchers have built robots that mimic insects, but this is the first two-winged robot built on such a small scale that can take off using the same motions as a real fly. The dynamics of such flight are very complicated and have been studied for years by researchers such as Ron Fearing, Wood’s former PhD advisor at the University of California, Berkeley. Fearing, who is building his own robotic insects, says that he was very impressed with the fact that Wood’s insect can fly: “It is certainly a major breakthrough.” But Fearing says that it is the first of many challenges in building a practical fly.
+Other researchers have built robots that mimic insects, but this is the first two-winged robot built on such a small scale that can take off using the same motions as a real fly. The dynamics of such flight are very complicated and have been studied for years by researchers such as Ron Fearing, Wood’s former PhD advisor at the University of California, Berkeley. Fearing, who is building his own robotic insects, says that he was very impressed with the fact that Wood’s insect can fly.“It is certainly a major breakthrough.” But Fearing says that it is the first of many challenges in building a practical fly.
 
 ![spider bug bot](https://farm6.static.flickr.com/5214/5422686531_d03a604389_b.jpg)
 
