@@ -84,6 +84,8 @@ _**3. Sensing obstacle**_
 |MOTION|Klann's mechanism|pantograph leg|Two-link manipulator leg| wheels|
 | |![klxcp](https://user-images.githubusercontent.com/42497380/45239740-e69b2080-b303-11e8-8bf3-e0b7838b26c5.jpg)|![panto](https://user-images.githubusercontent.com/42497380/45242734-c3c23980-b30e-11e8-94bc-2ceebeabb872.jpg)|![nnnnn](https://user-images.githubusercontent.com/42497380/45242723-b5741d80-b30e-11e8-8c89-44ea3b982c0b.jpg)|
 | | | | 
+| | | |
+| | | |
 |SENSOR|I-R sensor|Ultrsonic sensor| -  |  -  |  
 |  |![i r sr](https://user-images.githubusercontent.com/42497380/45240884-dc7b2100-b307-11e8-904f-293623c8f897.jpg)|![ultrasonic_sensor](https://user-images.githubusercontent.com/42497380/45243015-ee60c200-b30f-11e8-826d-4512fa006e33.jpg)|
 
