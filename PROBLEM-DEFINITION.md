@@ -89,5 +89,5 @@ Design spider bug bot which can be used in newly launched insect museum which is
 **Problem definition1.3**
 
 
-Design spider bug bot such that cost does not exceed rs.4000 which is operated by wireless means. It should be of the size 15 cubic cm by volume. which senses the obstacle at the distance of 5 cm. It can move to and fro as well left and right ,bug bot's eyes can glow.it can be used in the insect museum through which we can show basic parts and features of various insects,that should the entertainment the audience,as should be asthetically pleasing.
+Design spider bug bot such that cost does not exceed rs.4000 which is operated by wireless means. It should be of the size 15 cubic cm by volume. which senses the obstacle at the distance of 5 cm. It can move to and fro as well left and right ,bug bot's eyes can glow.It can be used in the insect museum through which we can show basic parts and features of various insects,that should entertain the audience,and should be asthetically pleasing.
 
