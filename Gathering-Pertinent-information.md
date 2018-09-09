@@ -86,6 +86,10 @@ Defusing bombs such as land mines.
 |3|servo motor| | |
 |4|switching regulator| | |
 |5|lopo battery| | |
+|6|wires| | | |
+|7|cooling fan| | |
+|8|voltage regulator| | |
+|9|Ubec| | |
 
 
 
