@@ -21,7 +21,6 @@
 |             |Recognise command| 
 |             |Start moving accordingly|
 |    |     |  |
-| | | |
 |sensing obstacle|   |Sense the obstacle|
 |  | | Stop the robot|
 | | |Detect user commands|
@@ -71,8 +70,8 @@ _**3. Sensing obstacle**_
 | | | | |
 |ACCEPTING COMMAND|Wi-Fi|Bluetooth|AUX cable| -   |
 | |![wifi](https://user-images.githubusercontent.com/42497380/45240938-1f3cf900-b308-11e8-9cad-f20ba15884d8.jpg)|![bluetooth](https://user-images.githubusercontent.com/42497380/45240880-d6854000-b307-11e8-9346-4ae15bdb7d4b.jpg)|![auxcabel](https://user-images.githubusercontent.com/42497380/45240876-ccfbd800-b307-11e8-9eb3-4b01e9c8f6fa.jpg)|	
-|INDICATION|IR- Indication|Sound|LED lights|
-| |![irindi](https://user-images.githubusercontent.com/42497380/45240892-e13fd500-b307-11e8-9bb7-cdff2a04709f.jpg)|![soundeng](https://user-images.githubusercontent.com/42497380/45242407-8315f080-b30d-11e8-8364-20fd4982e823.png)|![led-lights-4](https://user-images.githubusercontent.com/42497380/45240898-e69d1f80-b307-11e8-99e2-26f90ebb10dd.jpg)|
+|INDICATION||Sound|LED lights|
+| ||![soundeng](https://user-images.githubusercontent.com/42497380/45242407-8315f080-b30d-11e8-8364-20fd4982e823.png)|![led-lights-4](https://user-images.githubusercontent.com/42497380/45240898-e69d1f80-b307-11e8-99e2-26f90ebb10dd.jpg)|
 |MOTION|Klann's mechanism|pantograph leg|Two-link manipulator leg| wheels|
 | |![klxcp](https://user-images.githubusercontent.com/42497380/45239740-e69b2080-b303-11e8-8bf3-e0b7838b26c5.jpg)|![panto](https://user-images.githubusercontent.com/42497380/45242734-c3c23980-b30e-11e8-94bc-2ceebeabb872.jpg)|![nnnnn](https://user-images.githubusercontent.com/42497380/45242723-b5741d80-b30e-11e8-8c89-44ea3b982c0b.jpg)|
 |SENSOR|I-R sensor|Ultrsonic sensor| -  |  -  |  
@@ -105,31 +104,7 @@ _**3. Sensing obstacle**_
 
 
 
-![img-20180907-wa0006 2](https://user-images.githubusercontent.com/42497380/45236830-9ff4f880-b2fa-11e8-9a43-5151c0ac0bf5.jpg)
 
-**[Figure:Spider bot with Two-link manipulator mechanism]**
-
-
-***
-
-
-
-![img-20180907-wa0009 2](https://user-images.githubusercontent.com/42497380/45236988-1abe1380-b2fb-11e8-9f7e-7f5c79bb805b.jpg)
-                 
-**[Figure:Spider bot with Klann's mechanism ]**
-
-***
-
-
-![img-20180907-wa0007 2](https://user-images.githubusercontent.com/42497380/45236950-02e68f80-b2fb-11e8-9e6f-018f7766aa57.jpg)
-
-
-**[Figure:Spider bot with Klann's mechanism with wheels]**
-
-
-
-
-***
            
 ## Use case diagram:
 ![usecase](https://user-images.githubusercontent.com/42497380/45226289-159d9c00-b2dc-11e8-8895-ef234a559537.png)
