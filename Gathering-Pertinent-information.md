@@ -515,21 +515,9 @@ you will see the action as following
 * spider_open_v1.inospider_open_v1.inoDownload
 * spider_open_v3.inospider_open_v3.inoDownload
 
-## Step 14: Do Something Special
-
- Picture of Do Something Special
-you can add more special feature like change the move speed dynamically with remote control, that will let your robot more attractive.
-
-If you find my design interesting, you could make a small donation:
-http://paypal.me/RegisHsu
-
-Welcome to share the funny gaits or movement.
-
 The remote control
 
-https://www.instructables.com/id/DIY-Spider-Robot-P...
-
-Here are some idea share with you in my blog.
+https://www.instructables.com/id/DIY-Spider-Robot-P.
 
 http://regishsu.blogspot.tw/2015/09/robot-quadrupe...
 
