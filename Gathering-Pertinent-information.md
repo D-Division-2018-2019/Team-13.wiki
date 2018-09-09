@@ -73,6 +73,23 @@ Defusing bombs such as land mines.
 
                                            [3.Bug bot]
 
+
+
+
+
+
+
+|Si.no|Components used|Principle|Links|
+|-----|---------------|---------|-----|
+|1|DC motor| | |
+|2|Ardino nano microcontroller| | |
+|3|servo motor| | |
+|4|switching regulator| | |
+|5|lopo battery| | |
+
+
+
+
 ## Components 
 
 * DC motor mounts
