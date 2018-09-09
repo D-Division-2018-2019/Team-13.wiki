@@ -79,10 +79,10 @@ Defusing bombs such as land mines.
 
 
 
-|Si.no|Components used|Principle|Links|
+|Sr.no|Components used|Principle|Links|
 |-----|---------------|---------|-----|
-|1|DC motor| | |
-|2|Ardino nano microcontroller| | |
+|1|DC motor|A motor is an electrical machine which converts electrical energy into mechanical energy. | |
+|2|Ardino nano microcontroller|It consists of two memories- Program memory and the data memory.The code is stored in the flash program memory, whereas the data is stored in the data memory.  | |
 |3|servo motor| | |
 |4|switching regulator| | |
 |5|lopo battery| | |
@@ -90,6 +90,7 @@ Defusing bombs such as land mines.
 |7|cooling fan| | |
 |8|voltage regulator| | |
 |9|Ubec| | |
+|10|IR sensor|An infrared sensor is an electronic instrument that is used to sense certain characteristics of its surroundings. It does this by either emitting or detecting infrared radiation. | |
 
 
 
