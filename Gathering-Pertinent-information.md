@@ -184,7 +184,7 @@ When the armature of the motor is rotating, the conductors are also cutting the 
 By RegisHsuhttp://paypal.me/RegisHsuFollow More by
 the author:
 How to Make a Complex Shape 3D Model by SketchUpHandy Power Supply[vPython] Spider Robot Simulator
-About: My Chinese name is 許英豪. My background is Electronic and software engineering. I have over 30 years design experience on the SmartPhone, Tablet and Digital camera. I love DIY! More About RegisHsu »
+About: My Chinese name is . My background is Electronic and software engineering. I have over 30 years design experience on the SmartPhone, Tablet and Digital camera. I love DIY! More About RegisHsu »
 If you need extra support from me, it will be better that make some suitable donation to me:
 http://paypal.me/RegisHsu
 
