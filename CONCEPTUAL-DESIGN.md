@@ -29,3 +29,28 @@
 |+ score|
 |- score|
 |Total|
+
+
+## Justification
+|Design Idea No.|Objective|Score given|Justification|
+|---------------|---------|-----------|-------------|
+||Easy to use| ||
+|1|Entertainment| ||
+||Maximum operating time|
+| |cost|
+| |
+||Easy to use|
+|2 |Enterteinment|
+||maximum operating time|
+| |cost|
+| |
+||Easy to use|
+|3|Entertainment|
+| |Maximum operating time|
+| |cost|
+| |
+||Easy to use|
+|4|Entertainment|
+| |Maximum operating time|
+| |cost|
+
