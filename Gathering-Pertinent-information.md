@@ -79,18 +79,17 @@ Defusing bombs such as land mines.
 
 
 
-|Sr.no|Components used|Principle|Links|
-|-----|---------------|---------|-----|
-|1|DC motor|A motor is an electrical machine which converts electrical energy into mechanical energy. | |
-|2|Ardino nano microcontroller|It consists of two memories- Program memory and the data memory.The code is stored in the flash program memory, whereas the data is stored in the data memory.  | |
-|3|servo motor| | |
-|4|switching regulator| | |
-|5|lopo battery| | |
-|6|wires| | | |
-|7|cooling fan| | |
-|8|voltage regulator| | |
-|9|Ubec| | |
-|10|IR sensor|An infrared sensor is an electronic instrument that is used to sense certain characteristics of its surroundings. It does this by either emitting or detecting infrared radiation. | |
+|Sr.no|Components used|Principle         |Links|
+|-----|---------------|------------------|-----|
+|1|DC motor|A motor is an electrical machine which converts electrical energy into mechanical energy.|https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Transformer3d_col3.svg/1280px-Transformer3d_col3.svg.png|
+|2|Ardino nano microcontroller|It consists of two memories- Program memory and the data memory.The code is stored in the flash program memory, whereas the data is stored in the data memory.  |https://upload.wikimedia.org/wikipedia/commons/0/0f/Clone-Arduino-nano.jpg|
+|3|servo motor|A servo consists of a Motor (DC or AC), a potentiometer, gear assembly and a controlling circuit. First of all we use gear assembly to reduce RPM and to increase torque of motor.  |https://www.google.co.in/search?espv=2&ei=SSeWW9z1GY-gvQSBwrb4Dw&q=working+principle+of+servo+motor&oq=working+principle+of+servo+mot&gs_l=psy-ab.1.0.0l2j0i22i30k1l3.91260.98465.0.103590.20.16.0.0.0.0.1427.2737.3-1j6-1j1.3.0....0...1c.1.64.psy-ab..17.3.2736....0.I0Qh9KVms4Y |
+|4|switching regulator|A switch mode regulator is at the heart of any switch mode power supply. The switch mode regulator is the circuit that provides the voltage regulation. It can be used on its own or as part of a complete power supply. |https://www.google.co.in/search?    espv=2&ei=CSyWW5HMCMWCvQSg0pWABw&q=working+principle+of+switching+regulator&oq=working+principle+of+switching&gs_l=psy-ab.1.1.0j0i22i30k1l6.731987.738506.0.743335.15.15.0.0.0.0.416.2632.2-6j2j1.9.0....0...1c.1.64.psy-ab..6.9.2630...0i67k1.0.L7zZ3OGllwc |
+|5|lipo battery|intercalation and de-intercalation of lithium ions from a positive electrode material and a negative electrode material, with the liquid electrolyte providing a conductive medium. |https://www.google.co.in/search?espv=2&ei=-iuWW_OSK5mevQSDx4KIDw&q=working+principle+of+lipo+battery&oq=working+principle+of+lipo+battery&gs_l=psy-ab.3...4477.11015.0.12277.31.18.0.0.0.0.0.0..0.0....0...1c.1.64.psy-ab..31.0.0....0.LerLHmugiDE |
+|6|wires|used to connect different components together | |
+|7|cooling fan|The basic thermodynamic principle behind CPU cooling is convection. A hot object transfers some of that heat to the air molecules near its surface, cooling slightly in the process.|https://www.google.co.in/search?q=working+principle+of+cooling+fan&oq=working+&aqs=chrome.2.69i57j69i59l3j69i61j69i60.10021j0j7&sourceid=chrome&espv=2&es_sm=93&ie=UTF-8|
+|8|voltage regulator|A voltage regulator is used to regulate voltage level. ... It generates a fixed output voltage that remains constant for any changes in an input voltage or load conditions  |https://www.google.co.in/search?espv=2&ei=vieWW-iKFcvwvgSI76fYAg&q=working+principle+of+switching+regulator&oq=working+principle+of+switching+regulator&gs_l=psy-ab.3..0j0i22i30k1.120463.131804.0.133667.28.25.0.0.0.0.1282.1282.7-1.1.0....0...1c.1.64.psy-ab..27.1.1281....0.TRHFBSKFCxU  |
+|9|IR sensor|An infrared sensor is an electronic instrument that is used to sense certain characteristics of its surroundings. It does this by either emitting or detecting infrared radiation. |https://upload.wikimedia.org/wikipedia/commons/d/da/Infrared_Transceiver_Circuit.jpg |
 
 
 
