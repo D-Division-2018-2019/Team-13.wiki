@@ -12,10 +12,10 @@
 
 |si no|objectives|weightage|
 |-----|----------|---------|
-|1|maximum operating time|
-|2|Easy to use|
-|3|Entertianment|
-|4|portabilty|
+|1|maximum operating time|5|
+|2|Easy to use|9|
+|3|Entertianment|8|
+|4|portabilty|6|
 
 
 ## Pugh chart
