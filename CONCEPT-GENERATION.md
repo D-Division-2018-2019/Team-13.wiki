@@ -107,6 +107,9 @@ _**3. Sensing obstacle**_
 
 
 ***
+![img-20180910-wa0037](https://user-images.githubusercontent.com/42497380/45348112-5c84dd80-b5cb-11e8-844b-7bbb274484fd.jpg)
+
+
 
            
 ## Use case diagram:
