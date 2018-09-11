@@ -1,4 +1,4 @@
-# IDENTIFIED AND PRIORITISED OBJECTIVES
+d# IDENTIFIED AND PRIORITISED OBJECTIVES
 
 1.maxmium operating time
 
@@ -21,11 +21,11 @@
 ## Pugh chart
 |objectives|Desgin idea 1|Design idea 2|Design idea 3| Desgin idea 4|
 |----------|-------------|-------------|-------------|--------------|
-|maximum operating time|
-|Easy to use |
-|Entertianment |
-|portabilty|
-|cost|
+|maximum operating time|Datum|
+|Easy to use |Datum|
+|Entertianment |Datum|
+|portabilty|Datum|
+|cost|Datum|
 |+ score|
 |- score|
 |Total|
