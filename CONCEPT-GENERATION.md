@@ -96,13 +96,12 @@ _**3. Sensing obstacle**_
 
 ### Concepts: 
 
-![img-20180907-wa0012](https://user-images.githubusercontent.com/42497380/45236336-31636b00-b2f9-11e8-8413-d8609fda42c9.jpg)
+
                     
 **[Figure:spider bot with Pantograph mechanism]**
 
 ***
 
-![img-20180910-wa0037](https://user-images.githubusercontent.com/42497380/45348112-5c84dd80-b5cb-11e8-844b-7bbb274484fd.jpg)
 **[Figure:spider bot using klann's mechanism]**
 
 
@@ -110,14 +109,12 @@ _**3. Sensing obstacle**_
 ***
 
 
-![img-20180910-wa0040](https://user-images.githubusercontent.com/42497380/45348363-0e240e80-b5cc-11e8-95a2-fa1d97c0d4da.jpg)
 **[figure:spider bot using two-link leg mechanism]**
 
 
 ***
 
 
-![20180911_142100](https://user-images.githubusercontent.com/42497380/45349649-7d4f3200-b5cf-11e8-8b97-ce1300012315.jpg)
 
 
 
