@@ -68,7 +68,7 @@ _**3. Sensing obstacle**_
 |FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |---------|------|------|------|------|
 | | | | |
-|ACCEPTING COMMAND|Wi-Fi|Bluetooth|remote controller |
+|ACCEPTING COMMAND|Wi-Fi|Bluetooth|USB cable |
 | |![wifi](https://user-images.githubusercontent.com/42497380/45240938-1f3cf900-b308-11e8-9cad-f20ba15884d8.jpg)|![bluetooth](https://user-images.githubusercontent.com/42497380/45240880-d6854000-b307-11e8-9346-4ae15bdb7d4b.jpg)||	
 |INDICATION||Sound|LED lights|
 | ||![soundeng](https://user-images.githubusercontent.com/42497380/45242407-8315f080-b30d-11e8-8364-20fd4982e823.png)|![led-lights-4](https://user-images.githubusercontent.com/42497380/45240898-e69d1f80-b307-11e8-99e2-26f90ebb10dd.jpg)|
