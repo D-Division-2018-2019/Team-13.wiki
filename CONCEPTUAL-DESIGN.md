@@ -33,15 +33,15 @@ d# IDENTIFIED AND PRIORITISED OBJECTIVES
 ## Justification
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
-||Easy to use| ||
-|1|Entertainment| ||
-||Maximum operating time|
-| |cost|
+||Easy to use| 0||
+|1|Entertainment| 0||
+||Maximum operating time|0
+||portability|0|
 | |
-||Easy to use|
-|2 |Enterteinment|
-||maximum operating time|
-| |cost|
+||Easy to use|0|as it is also operated using mobile as that of the datum|
+|2 |Enterteinment|10|as it moves on wheels it is feasible and more entertaining|
+||maximum operating time|10|as it uses single motor it needs less power and operates for long time|
+||portability|0|compared to datum both designs are equally portable|
 | |
 ||Easy to use|
 |3|Entertainment|
