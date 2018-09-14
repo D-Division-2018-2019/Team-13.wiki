@@ -25,31 +25,31 @@ d# IDENTIFIED AND PRIORITISED OBJECTIVES
 |Easy to use |Datum|0|--|-|
 |Entertianment |Datum|++|+|++|
 |portabilty|Datum|0|--|-|
-|+ score|0|20|5|10|
-|- score|0|0|-25|-15|
-|Total|0|20|-20|-5|
+|+ score|0|26|8|16|
+|- score|0|0|-30|-21|
+|Total|0|20|-22|-5|
 
 
 ## Justification
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
-||Easy to use| 0||
-|1|Entertainment| 0||
+|1|Easy to use| 0||
+||Entertainment| 0||
 ||Maximum operating time|0
 ||portability|0|
 | |
-||Easy to use|0|as it is also operated using mobile as that of the datum|
-|2 |Enterteinment|10|as it moves on wheels it is feasible and more entertaining|
+|2|Easy to use|0|as it is also operated using mobile as that of the datum|
+||Enterteinment|10|as it moves on wheels it is feasible and more entertaining|
 ||maximum operating time|10|as it uses single motor it needs less power and operates for long time|
 ||portability|0|compared to datum both designs are equally portable|
 | |
-||Easy to use|
-|3|Entertainment|
-| |Maximum operating time|
-| |cost|
+|3|Easy to use|-18|using USB cable it is difficult to use|
+||Entertainment|8|
+| |Maximum operating time|-5|as design uses 4 motors it needs more power so less operating time|
+| |portability|-12|using USB cabel it is difficult to move user should also move along with the machine|
 | |
-||Easy to use|
-|4|Entertainment|
-| |Maximum operating time|
-| |cost|
+|4|Easy to use|-9|as this design is laptop operated laptop cannot be operated by all kind of users|
+||Entertainment|16|using laptop can be entertaining to the users|
+| |Maximum operating time|-5|as it uses 4 motors it needs more power hence less operating time|
+| |portability|-6|carring the bulky laptop is difficult as compared to mobile|
 
