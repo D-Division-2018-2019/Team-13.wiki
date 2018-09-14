@@ -21,14 +21,13 @@ d# IDENTIFIED AND PRIORITISED OBJECTIVES
 ## Pugh chart
 |objectives|Desgin idea 1|Design idea 2|Design idea 3| Desgin idea 4|
 |----------|-------------|-------------|-------------|--------------|
-|maximum operating time|Datum|
-|Easy to use |Datum|
-|Entertianment |Datum|
-|portabilty|Datum|
-|cost|Datum|
-|+ score|
-|- score|
-|Total|
+|maximum operating time|Datum|+|-|-|
+|Easy to use |Datum|0|--|-|
+|Entertianment |Datum|++|+|++|
+|portabilty|Datum|0|--|-|
+|+ score|0|20|5|10|
+|- score|0|0|-25|-15|
+|Total|0|20|-20|-5|
 
 
 ## Justification
