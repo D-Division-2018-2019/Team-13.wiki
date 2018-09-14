@@ -104,6 +104,7 @@ _**3. Sensing obstacle**_
 ![mechanical-spider-007](https://user-images.githubusercontent.com/42497380/45531574-00f66200-b80e-11e8-8b03-281d7e760d89.jpeg)
 
 **[Figure:spider bot using klann's mechanism]**
+![20180914_130717](https://user-images.githubusercontent.com/42497380/45558078-a59f9080-b85c-11e8-82c9-230b0badacdd.jpg)
 
 
 
