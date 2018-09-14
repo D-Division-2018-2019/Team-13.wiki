@@ -101,6 +101,7 @@ _**3. Sensing obstacle**_
 **[Figure:spider bot with Pantograph mechanism]**
 
 ***
+![mechanical-spider-007](https://user-images.githubusercontent.com/42497380/45531574-00f66200-b80e-11e8-8b03-281d7e760d89.jpeg)
 
 **[Figure:spider bot using klann's mechanism]**
 
