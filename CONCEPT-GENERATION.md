@@ -98,20 +98,29 @@ _**3. Sensing obstacle**_
 
 ![20180914_130802](https://user-images.githubusercontent.com/42497380/45581630-50e13180-b8bf-11e8-9bb3-c8d489d0f786.jpg)
 
-                    
-**[Figure:spider bot with Pantograph mechanism]**
+* Two-link manipulator leg mechanism
+* LED indication
+* Wi-fi                     
 
 ***
 ![mechanical-spider-007](https://user-images.githubusercontent.com/42497380/45531574-00f66200-b80e-11e8-8b03-281d7e760d89.jpeg)
 
-**[Figure:spider bot using klann's mechanism]**
-![20180914_130717](https://user-images.githubusercontent.com/42497380/45558078-a59f9080-b85c-11e8-82c9-230b0badacdd.jpg)
+* Klann's mechanism
+* sound indication
+* Bluetooth 
 
+
+![20180914_130717](https://user-images.githubusercontent.com/42497380/45558078-a59f9080-b85c-11e8-82c9-230b0badacdd.jpg)
+* Wheels
+* LED indication
+* Bluetooth
 
 
 ***
 ![20180914_130736](https://user-images.githubusercontent.com/42497380/45561498-8b1de500-b865-11e8-93bf-1c74b017e355.jpg)
-
+* Pantograph mechanism
+* LED indication
+* USB cable
 
 
 **[figure:spider bot using two-link leg mechanism]**
