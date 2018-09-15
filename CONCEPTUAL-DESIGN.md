@@ -56,8 +56,5 @@
 
 
 
-
-![glassbox](https://user-images.githubusercontent.com/42508671/45582545-a9b8c600-b8cf-11e8-945f-0ce3475a2bfe.png)
-
-
+![glassbox](https://user-images.githubusercontent.com/42508671/45582719-9bb87480-b8d2-11e8-92c7-ab44d22a4cbd.png)
 
