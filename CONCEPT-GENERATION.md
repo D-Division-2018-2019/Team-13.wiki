@@ -123,7 +123,6 @@ _**3. Sensing obstacle**_
 * USB cable
 
 
-**[figure:spider bot using two-link leg mechanism]**
 
 
 ***
