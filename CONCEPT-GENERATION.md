@@ -96,6 +96,7 @@ _**3. Sensing obstacle**_
 
 ### Concepts: 
 
+![20180914_130802](https://user-images.githubusercontent.com/42497380/45581630-50e13180-b8bf-11e8-9bb3-c8d489d0f786.jpg)
 
                     
 **[Figure:spider bot with Pantograph mechanism]**
