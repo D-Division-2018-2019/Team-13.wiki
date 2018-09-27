@@ -4,7 +4,36 @@
 
 
 ##Identifying Sub-system 
-* Movment
+* Movment unit
+* obstacle sensing unit
+* power supply unit
+
+## Interaction between sub system 
+**1.**
+|Unit|Interaction|Power supply Unit|Obstacle sensing unit|
+|----|-----------|-----------------|---------------------|
+|movement unit|material|yes|yes|
+|       |data|yes|yes|
+|       |energy|yes|no|
+|       |spatial|no|yes|
+
+**2.**
+|Unit|Interaction|Power supply unit|movement unit|
+|----|-----------|-----------------|-------------|
+|obstacle sensing unit|material|no|no|
+|     |data|no|yes|
+|     |energy|yes|no|
+|     |spatial|no|yes|
+
+**3.**
+|unit|interaction|movement unit|obstacle sensing unit|
+|----|-----------|-------------|---------------------|
+|power supply unit|material|no|no|
+|     |data|no|no|
+|   |energy|yes|yes|
+|   |spatial|no|no|
+
+
 
 
 
