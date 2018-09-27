@@ -43,10 +43,10 @@
 ||maximum operating time|-5|as design uses 4 motors it needs more power so less operating time|
 ||portability|-12|using USB cabal it is difficult to move user should also move along with the machine|
 | |
-|3|Easy to use|-18|using USB cable it is difficult to use|
-||Entertainment|8|
-| |Maximum operating time|-5|as design uses 4 motors it needs more power so less operating time|
-| |portability|-12|using USB cabal it is difficult to move user should also move along with the machine|
+|3|Easy to use|0|as it is also operated using mobile|
+||Entertainment|10| as it moves on legs and more entertainment |
+| |Maximum operating time|-10|as it uses single motor it needs less power and operates|
+| |portability|0|compared to datum both design are equally portable|
 | |
 |4|Easy to use|-9|as this design is laptop operated laptop cannot be operated by all kind of users|
 ||Entertainment|16|using laptop can be entertaining to the users|
