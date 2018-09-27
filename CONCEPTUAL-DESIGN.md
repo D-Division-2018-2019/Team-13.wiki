@@ -21,13 +21,13 @@
 ## Pugh chart
 |objectives|Desgin idea 1|Design idea 2|Design idea 3| Desgin idea 4|
 |----------|-------------|-------------|-------------|--------------|
-|maximum operating time|Datum|+|-|-|
-|Easy to use |Datum|0|--|-|
-|Entertianment |Datum|++|+|++|
-|portabilty|Datum|0|--|-|
-|+ score|0|26|8|16|
-|- score|0|0|-30|-21|
-|Total|0|20|-22|-5|
+|maximum operating time|Datum|-|+|-|
+|Easy to use |Datum|--|0|-|
+|Entertianment |Datum|+|++|++|
+|portabilty|Datum|--|0|-|
+|+ score|0|8|26|16|
+|- score|0|-30|0|-21|
+|Total|0|-22|20|-5|
 
 
 ## Justification
