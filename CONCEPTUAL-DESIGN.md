@@ -45,7 +45,7 @@
 | |
 |3|Easy to use|0|as it is also operated using mobile|
 ||Entertainment|10| as it moves on legs and more entertainment |
-| |Maximum operating time|-10|as it uses single motor it needs less power and operates|
+| |Maximum operating time|10|as it uses single motor it needs less power and operates|
 | |portability|0|compared to datum both design are equally portable|
 | |
 |4|Easy to use|-9|as this design is laptop operated laptop cannot be operated by all kind of users|
