@@ -1,3 +1,8 @@
+# Flow chart
+
+![screenshot 2](https://user-images.githubusercontent.com/42636401/46863712-b4ff0300-ce35-11e8-91dd-844ed73e3bac.png)
+
+
 # Bill  Of Material
 |sl.no.|part name|material with which the part is made|description about part|quality required|fabrication process|
 |------|---------|------------------------------------|----------------------|----------------|-------------------|
