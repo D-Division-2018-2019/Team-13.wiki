@@ -4,6 +4,7 @@
 
 
 ## Circuit Diagram
+![six servo motor](https://user-images.githubusercontent.com/42508671/46901001-0efcd880-cec9-11e8-9672-3bc650370e08.jpg)
 
 
 
