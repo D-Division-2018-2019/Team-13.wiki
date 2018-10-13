@@ -5,7 +5,6 @@
 
 ## Circuit Diagram
 
-![3servo](https://user-images.githubusercontent.com/42497380/46900778-49fd0d00-cec5-11e8-9162-6285db659824.png)
 
 ![six servo motor](https://user-images.githubusercontent.com/42636401/46900913-bed14680-cec7-11e8-9337-49bf8ecea474.jpg)
 
