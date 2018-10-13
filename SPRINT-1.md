@@ -3,8 +3,9 @@
 ![screenshot 2](https://user-images.githubusercontent.com/42636401/46863712-b4ff0300-ce35-11e8-91dd-844ed73e3bac.png)
 
 
-## circuit diagram
-![arduinocircuit](https://user-images.githubusercontent.com/42497380/46900517-03a5af00-cec1-11e8-81f5-0727210437a5.png)
+## Circuit Diagram
+
+![3servo](https://user-images.githubusercontent.com/42497380/46900778-49fd0d00-cec5-11e8-9162-6285db659824.png)
 
 
 # Bill  Of Material
