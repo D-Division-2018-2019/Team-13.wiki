@@ -6,7 +6,6 @@
 ## Circuit Diagram
 
 
-![six servo motor](https://user-images.githubusercontent.com/42636401/46900913-bed14680-cec7-11e8-9337-49bf8ecea474.jpg)
 
 # Bill  Of Material
 |sl.no.|part name|material with which the part is made|description about part|quantity required|fabrication process|
