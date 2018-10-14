@@ -116,11 +116,7 @@ _**3. Sensing obstacle**_
 * Bluetooth
 
 
-***
-![20180914_130736](https://user-images.githubusercontent.com/42497380/45561498-8b1de500-b865-11e8-93bf-1c74b017e355.jpg)
-* Pantograph mechanism
-* LED indication
-* USB cable
+
 
 
 
