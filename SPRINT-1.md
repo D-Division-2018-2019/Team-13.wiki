@@ -19,7 +19,7 @@
 |06.|chases|acrylic sheet| - |2|laser cutting|
 |07.|jumper wire| - |m/m and m/f|30|-|
 |08.|bread board|-|half size|1|-|
-|09.|IR sensors|-|3.3V-5V|1|-|
+|09.|ultrasonic sensors|-|3.3V-5V|1|-|
 |10.|IR transmitter|-|-|1|-|
 |11.|IR receiver|-|-|1|-|
 |12.|resistors|-|-|1|-|   
